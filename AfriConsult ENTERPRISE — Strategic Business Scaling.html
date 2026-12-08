@@ -1,0 +1,2934 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AfriConsult ENTERPRISE | Strategic Business Scaling — Lagos, Nigeria</title>
+  <meta name="description" content="AfriConsult ENTERPRISE is a Nigerian business development and strategic consulting firm in Lekki, Lagos helping organisations transform ideas, overcome operational challenges, and scale with clarity and measurable execution." />
+  <meta name="keywords" content="business consulting in Nigeria, business development company Nigeria, business consulting Lagos, strategic business consulting Nigeria, business analytics Nigeria, SME business consulting Lagos, procurement consulting Nigeria, African business strategy" />
+  <link rel="canonical" href="https://africon.ng/" />
+
+  <!-- Open Graph / Twitter Metadata -->
+  <meta property="og:title" content="AfriConsult ENTERPRISE | Strategic Business Scaling" />
+  <meta property="og:description" content="We help businesses transform ideas, overcome operational challenges and scale with clarity, strategy and measurable execution." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://africon.ng/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AfriConsult ENTERPRISE | Strategic Business Scaling" />
+
+  <!-- Structured Data (Schema.org ProfessionalService) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ConsultingFirm",
+    "name": "AfriConsult ENTERPRISE",
+    "slogan": "Strategic Business Scaling",
+    "url": "https://www.africon.ng",
+    "telephone": "+2348104030653",
+    "email": "africonenterprise@gmail.com",
+    "founder": {
+      "@type": "Person",
+      "name": "Edem O. Effiong",
+      "jobTitle": "Executive Director / Business Analyst / Business Development Executive"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Balogun Estate Road, Balogun Town, Lekki",
+      "addressLocality": "Lagos",
+      "addressRegion": "Lagos State",
+      "addressCountry": "NG"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts: Cinzel & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            obsidian: {
+              950: '#050507',
+              900: '#070709',
+              850: '#0B0C10',
+              800: '#101218',
+              700: '#171A23'
+            },
+            gold: {
+              200: '#F7EECA',
+              300: '#F3E5AB',
+              400: '#E5C667',
+              500: '#D4AF37',
+              600: '#AA8226',
+              700: '#7C5D18'
+            }
+          },
+          fontFamily: {
+            display: ['Cinzel', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            'gold-glow': '0 0 30px rgba(212, 175, 55, 0.16)',
+            'gold-strong': '0 0 40px rgba(212, 175, 55, 0.28)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-obsidian: #070709;
+      --gold-primary: #D4AF37;
+      --gold-light: #F3E5AB;
+      --gold-dark: #AA8226;
+    }
+
+    body {
+      background-color: #070709;
+      color: #F3F4F6;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Metallic Gold Foil Text Gradient */
+    .text-gold-foil {
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 45%, #AA8226 75%, #F3E5AB 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 200% auto;
+    }
+
+    /* Brushed Gold Button */
+    .btn-gold {
+      background: linear-gradient(135deg, #E5C667 0%, #D4AF37 50%, #AA8226 100%);
+      color: #070709;
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-gold:hover {
+      filter: brightness(1.08);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(212, 175, 55, 0.32);
+    }
+
+    /* Subtle Executive Grid Pattern inspired by Luxury Business Card */
+    .african-geo-pattern {
+      background-image: 
+        radial-gradient(circle at 2px 2px, rgba(212, 175, 55, 0.11) 1px, transparent 0),
+        linear-gradient(to right, rgba(212, 175, 55, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(212, 175, 55, 0.03) 1px, transparent 1px);
+      background-size: 36px 36px, 72px 72px, 72px 72px;
+    }
+
+    /* Glass Card */
+    .exec-card {
+      background: linear-gradient(160deg, rgba(16, 18, 24, 0.92) 0%, rgba(9, 10, 14, 0.96) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.22);
+      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .exec-card:hover {
+      border-color: rgba(212, 175, 55, 0.65);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65), 0 0 24px rgba(212, 175, 55, 0.12);
+      transform: translateY(-3px);
+    }
+
+    /* Orbital Pulse Animation */
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinReverseSlow {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    .animate-orbit-slow {
+      animation: spinSlow 48s linear infinite;
+    }
+    .animate-orbit-reverse {
+      animation: spinReverseSlow 36s linear infinite;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #070709;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #332A10;
+      border-radius: 9999px;
+      border: 1px solid #D4AF37;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #AA8226;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-obsidian-950">
+
+  <!-- ===================================================================== -->
+  <!-- 1. STICKY RESPONSIVE NAVIGATION BAR                                   -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-obsidian-900/85 backdrop-blur-xl border-b border-gold-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Mark & Wordmark -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <!-- Custom Geometric Emblem inspired by AfriConsult Card -->
+          <div class="relative w-11 h-11 rounded-xl bg-obsidian-800 border border-gold-500/50 flex items-center justify-center shadow-gold-glow group-hover:border-gold-400 transition-all">
+            <svg class="w-7 h-7" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <polygon points="20,3 35,11.5 35,28.5 20,37 5,28.5 5,11.5" stroke="#D4AF37" stroke-width="1.6" />
+              <path d="M20 9L29 29H24.6L22.7 24.4H17.3L15.4 29H11L20 9ZM18.7 21H21.3L20 17.5L18.7 21Z" fill="url(#goldGradNav)" />
+              <circle cx="20" cy="5.5" r="1.4" fill="#F3E5AB" />
+              <defs>
+                <linearGradient id="goldGradNav" x1="11" y1="9" x2="29" y2="29" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#F3E5AB" />
+                  <stop offset="0.5" stop-color="#D4AF37" />
+                  <stop offset="1" stop-color="#AA8226" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-display font-bold text-lg sm:text-xl tracking-wider text-white">AfriConsult</span>
+              <span class="text-[10px] sm:text-xs font-semibold tracking-[0.22em] text-gold-400 uppercase">ENTERPRISE</span>
+            </div>
+            <p class="text-[10px] tracking-[0.18em] text-gray-400 uppercase hidden sm:block">Strategic Business Scaling</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden xl:flex items-center gap-6 text-[13px] font-medium text-gray-300" aria-label="Primary Navigation">
+          <a href="#home" class="hover:text-gold-400 transition-colors py-2">Home</a>
+          <a href="#about" class="hover:text-gold-400 transition-colors py-2">About</a>
+          <a href="#services" class="hover:text-gold-400 transition-colors py-2">Services</a>
+          <a href="#solutions" class="hover:text-gold-400 transition-colors py-2">Solutions</a>
+          <a href="#industries" class="hover:text-gold-400 transition-colors py-2">Industries</a>
+          <a href="#insights" class="hover:text-gold-400 transition-colors py-2">Insights</a>
+          <a href="#clients" class="hover:text-gold-400 transition-colors py-2">Clients</a>
+          <a href="#testimonials" class="hover:text-gold-400 transition-colors py-2">Testimonials</a>
+          <a href="#contact" class="hover:text-gold-400 transition-colors py-2">Contact</a>
+        </nav>
+
+        <!-- Action Buttons: WhatsApp AI Assistant + Admin CMS + Mobile Menu -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button onclick="openAdminModal()" title="Open AfriConsult CMS & Analytics Dashboard" class="hidden md:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-gold-500/30 bg-obsidian-800/80 text-xs font-medium text-gray-300 hover:text-gold-300 hover:border-gold-500/70 transition-all">
+            <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span>CMS</span>
+          </button>
+
+          <button onclick="toggleAIChat(true)" class="btn-gold inline-flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold tracking-wide shadow-gold-glow">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-obsidian-950 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-obsidian-950"></span>
+            </span>
+            <span class="hidden sm:inline">WhatsApp AI Assistant</span>
+            <span class="sm:hidden">AI Assistant</span>
+          </button>
+
+          <!-- Animated Mobile Hamburger Button -->
+          <button id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" aria-expanded="false" class="xl:hidden p-2.5 rounded-xl border border-gold-500/30 bg-obsidian-800 text-gold-400 hover:bg-obsidian-700 focus:outline-none">
+            <svg id="hamburgerIcon" class="w-6 h-6 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden xl:hidden bg-obsidian-900/98 border-b border-gold-500/30 backdrop-blur-2xl">
+      <div class="px-4 pt-3 pb-6 space-y-1.5">
+        <a href="#home" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">Home</a>
+        <a href="#about" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">About AfriConsult</a>
+        <a href="#services" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">Services</a>
+        <a href="#solutions" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">Growth Framework</a>
+        <a href="#industries" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">Industries</a>
+        <a href="#insights" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">Insights &amp; Intelligence</a>
+        <a href="#clients" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">Clients &amp; Case Studies</a>
+        <a href="#testimonials" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">Testimonials</a>
+        <a href="#contact" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-gray-200 hover:bg-gold-500/10 hover:text-gold-400">Contact &amp; Consultation</a>
+        <div class="pt-3 border-t border-gold-500/20 flex flex-col sm:flex-row gap-2.5 px-2">
+          <button onclick="closeMobileMenu(); openAdminModal();" class="w-full py-3 px-4 rounded-xl border border-gold-500/40 text-gold-300 text-sm font-semibold text-center">Open Admin CMS</button>
+          <a href="https://wa.me/2348104030653?text=Welcome%20to%20AfriConsult%20Enterprise.%20I%20would%20like%20to%20discuss%20strategic%20business%20scaling." target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl btn-gold text-sm font-bold text-center">Direct WhatsApp (+234 810 403 0653)</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HERO SECTION WITH ANIMATED GLOBAL NETWORK CANVAS                   -->
+  <!-- ===================================================================== -->
+  <section id="home" class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden bg-obsidian-950">
+    <!-- Interactive HTML5 Network Canvas -->
+    <canvas id="heroNetworkCanvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-85"></canvas>
+
+    <!-- Radial Vignette & Subtle Gold Glow -->
+    <div class="absolute inset-0 bg-gradient-to-b from-obsidian-950/60 via-obsidian-950/55 to-obsidian-900 pointer-events-none"></div>
+    <div class="absolute -top-32 right-1/4 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-10 left-10 w-80 h-80 bg-gold-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Hero Left Column -->
+        <div class="lg:col-span-8 space-y-7">
+          <!-- Gold Executive Tagline Pill -->
+          <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full border border-gold-500/40 bg-obsidian-800/80 backdrop-blur-md">
+            <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+            <span class="text-xs sm:text-sm font-semibold tracking-[0.22em] text-gold-300 uppercase">Strategic Business Scaling</span>
+          </div>
+
+          <!-- Main Brand Display Headline -->
+          <div class="space-y-3">
+            <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.08]">
+              AfriConsult <span class="text-gold-foil block sm:inline">ENTERPRISE</span>
+            </h1>
+            <p class="text-lg sm:text-2xl text-gray-200 font-light max-w-3xl leading-relaxed pt-2">
+              We help businesses transform ideas, overcome operational challenges and scale with <span class="text-gold-300 font-medium">clarity</span>, <span class="text-gold-300 font-medium">strategy</span> and <span class="text-gold-300 font-medium">measurable execution</span>.
+            </p>
+          </div>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="#contact" class="btn-gold px-8 py-4 rounded-xl font-bold text-sm sm:text-base tracking-wide text-center inline-flex items-center justify-center gap-2.5">
+              <span>Start a Conversation</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#services" class="px-8 py-4 rounded-xl border border-gold-500/45 bg-obsidian-800/70 hover:bg-gold-500/10 hover:border-gold-400 text-white font-semibold text-sm sm:text-base tracking-wide text-center transition-all inline-flex items-center justify-center gap-2.5">
+              <span>Explore Our Services</span>
+              <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+          </div>
+
+          <!-- Executive Trust Strip -->
+          <div class="pt-6 border-t border-gold-500/20 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs sm:text-sm text-gray-300">
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-lg bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </span>
+              <span>Headquartered in <strong class="text-white">Lekki, Lagos</strong></span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-lg bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+              </span>
+              <span>Strategy to <strong class="text-white">Measurable Execution</strong></span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-lg bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+              </span>
+              <span>African Insight, <strong class="text-white">Global Standard</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Digital Executive Business Card Inspired by Brand Reference -->
+        <div class="lg:col-span-4">
+          <div class="exec-card rounded-2xl p-6 sm:p-7 relative overflow-hidden african-geo-pattern shadow-gold-strong">
+            <div class="absolute top-0 right-0 w-28 h-28 bg-gradient-to-bl from-gold-500/20 to-transparent pointer-events-none"></div>
+            <div class="flex items-center justify-between border-b border-gold-500/25 pb-4 mb-5">
+              <div>
+                <p class="text-[11px] uppercase tracking-[0.22em] text-gold-400 font-semibold">Executive Desk</p>
+                <h2 class="font-display text-lg font-bold text-white mt-0.5">AfriConsult ENTERPRISE</h2>
+              </div>
+              <span class="px-2.5 py-1 rounded-md bg-gold-500/15 border border-gold-500/40 text-[10px] font-bold text-gold-300 uppercase tracking-wider">africon.ng</span>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <p class="text-base font-bold text-white">Edem O. Effiong</p>
+                <p class="text-xs text-gold-300/90 leading-relaxed mt-0.5">Business Analyst • Business Development Executive • Executive Director</p>
+              </div>
+
+              <div class="space-y-2.5 text-xs text-gray-300 pt-1">
+                <a href="tel:+2348104030653" class="flex items-center gap-2.5 hover:text-gold-400 transition-colors">
+                  <span class="text-gold-400 font-bold">TEL</span>
+                  <span>+234 810 403 0653</span>
+                </a>
+                <a href="https://wa.me/2348104030653" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 hover:text-gold-400 transition-colors">
+                  <span class="text-gold-400 font-bold">WA</span>
+                  <span>+234 810 403 0653 (Instant Advisory)</span>
+                </a>
+                <a href="mailto:africonenterprise@gmail.com" class="flex items-center gap-2.5 hover:text-gold-400 transition-colors">
+                  <span class="text-gold-400 font-bold">MAIL</span>
+                  <span>africonenterprise@gmail.com</span>
+                </a>
+                <div class="flex items-start gap-2.5">
+                  <span class="text-gold-400 font-bold">HQ</span>
+                  <span>Balogun Estate Road, Balogun Town, Lekki, Lagos State, Nigeria</span>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-gold-500/20 flex items-center justify-between gap-3">
+                <button onclick="toggleAIChat(true)" class="flex-1 py-2.5 px-3 rounded-xl bg-gold-500/15 hover:bg-gold-500/25 border border-gold-500/40 text-gold-300 text-xs font-semibold transition-all text-center">
+                  Ask AI Consultant
+                </button>
+                <a href="#qr-connect" class="py-2.5 px-3 rounded-xl bg-obsidian-950 border border-gold-500/30 hover:border-gold-400 text-gray-300 text-xs font-semibold transition-all">
+                  Scan QR
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. ABOUT AFRICONSULT (STORY, MISSION, VISION, 5-STEP APPROACH)        -->
+  <!-- ===================================================================== -->
+  <section id="about" class="py-20 sm:py-28 bg-obsidian-900 border-t border-gold-500/15 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="max-w-3xl">
+        <p class="text-xs font-bold tracking-[0.25em] text-gold-400 uppercase mb-3">About AfriConsult Enterprise</p>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
+          Bridging Strategic Intelligence &amp; <span class="text-gold-foil">Operational Execution</span>
+        </h2>
+        <p class="mt-5 text-gray-300 text-base sm:text-lg leading-relaxed">
+          AfriConsult ENTERPRISE is a Nigerian business development and strategic consulting partner built for ambitious founders, corporate leaders, and institutions. Headquartered in Lekki, Lagos, we help organisations identify high-value commercial opportunities, sharpen executive decision-making, strengthen internal operations, and build scalable systems capable of thriving across African and global markets.
+        </p>
+      </div>
+
+      <!-- Mission & Vision Cards -->
+      <div class="grid md:grid-cols-2 gap-6 sm:gap-8 mt-12">
+        <div class="exec-card rounded-2xl p-7 sm:p-9 relative overflow-hidden">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/40 flex items-center justify-center text-gold-400 mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <span class="text-xs font-bold tracking-[0.2em] text-gold-400 uppercase">Our Mission</span>
+          <h3 class="font-display text-xl sm:text-2xl font-bold text-white mt-2">
+            Helping businesses turn opportunities into sustainable growth.
+          </h3>
+          <p class="text-gray-400 text-sm sm:text-base mt-3 leading-relaxed">
+            We partner directly with leadership teams to convert market potential into structured revenue, resilient operations, and repeatable commercial performance.
+          </p>
+        </div>
+
+        <div class="exec-card rounded-2xl p-7 sm:p-9 relative overflow-hidden">
+          <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/40 flex items-center justify-center text-gold-400 mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 010 18M12 3a14.5 14.5 0 000 18"/></svg>
+          </div>
+          <span class="text-xs font-bold tracking-[0.2em] text-gold-400 uppercase">Our Vision</span>
+          <h3 class="font-display text-xl sm:text-2xl font-bold text-white mt-2">
+            To become a trusted African business development and consulting partner with global relevance.
+          </h3>
+          <p class="text-gray-400 text-sm sm:text-base mt-3 leading-relaxed">
+            Setting the benchmark for analytical rigour, ethical partnership, and world-class corporate advisory rooted in deep African market mastery.
+          </p>
+        </div>
+      </div>
+
+      <!-- Animated 5-Step Approach -->
+      <div class="mt-16 pt-12 border-t border-gold-500/20">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold tracking-[0.22em] text-gold-400 uppercase">Our Approach</span>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Five-Stage Execution Discipline</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-gray-400">Select any stage below to inspect our consulting methodology</p>
+        </div>
+
+        <div id="approachStepsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <!-- Populated dynamically via JS for interactive selection -->
+        </div>
+
+        <!-- Active Approach Detail Bar -->
+        <div id="approachDetailPanel" class="mt-5 rounded-2xl border border-gold-500/35 bg-obsidian-850/90 p-6 flex flex-col md:flex-row md:items-center justify-between gap-4 transition-all">
+          <div>
+            <span id="approachStepBadge" class="text-xs font-bold uppercase tracking-widest text-gold-400">Step 01 • Analyse</span>
+            <h4 id="approachStepTitle" class="text-lg sm:text-xl font-bold text-white mt-1">Diagnostic Intelligence &amp; Baseline Audit</h4>
+            <p id="approachStepDesc" class="text-sm text-gray-300 mt-1.5 max-w-3xl">We interrogate financial performance, operational workflows, customer economics, and market realities to uncover root bottlenecks and untapped profit pools.</p>
+          </div>
+          <div class="shrink-0">
+            <span id="approachStepOutput" class="inline-block px-4 py-2 rounded-xl bg-gold-500/10 border border-gold-500/30 text-xs font-semibold text-gold-300">Deliverable: Diagnostic Intelligence Brief</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. SERVICES (8 INTERACTIVE CARDS + SERVICE DETAIL MODAL)              -->
+  <!-- ===================================================================== -->
+  <section id="services" class="py-20 sm:py-28 bg-obsidian-950 border-t border-gold-500/15 african-geo-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <p class="text-xs font-bold tracking-[0.25em] text-gold-400 uppercase mb-3">Advisory &amp; Execution Capabilities</p>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+          Core Consulting <span class="text-gold-foil">Services</span>
+        </h2>
+        <p class="mt-4 text-gray-300 text-base sm:text-lg">
+          Integrated strategic, analytical, and commercial solutions engineered to solve complex business challenges and accelerate sustainable expansion.
+        </p>
+      </div>
+
+      <!-- 8 Service Cards Grid -->
+      <div id="servicesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Rendered dynamically by JS -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. SIGNATURE SOLUTION: THE AFRICONSULT GROWTH FRAMEWORK               -->
+  <!-- ===================================================================== -->
+  <section id="solutions" class="py-20 sm:py-28 bg-obsidian-900 border-t border-gold-500/15 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="inline-block px-3.5 py-1 rounded-full border border-gold-500/40 bg-gold-500/10 text-xs font-bold tracking-[0.22em] text-gold-300 uppercase mb-3">Proprietary Methodology</span>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+          THE AFRICONSULT <span class="text-gold-foil">GROWTH FRAMEWORK</span>
+        </h2>
+        <p class="mt-4 text-gray-300 text-base sm:text-lg">
+          Strategy without execution is merely theory. Our closed-loop circular growth system moves organisations seamlessly from market discovery to disciplined scale.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Circular Interactive Orbital Diagram (Left / Top) -->
+        <div class="lg:col-span-6 flex items-center justify-center">
+          <div class="relative w-[320px] h-[320px] sm:w-[430px] sm:h-[430px] flex items-center justify-center">
+            
+            <!-- Outer Dashed Gold Orbit -->
+            <div class="absolute inset-3 rounded-full border border-dashed border-gold-500/35 animate-orbit-slow pointer-events-none"></div>
+            <!-- Inner Solid Gold Ring -->
+            <div class="absolute inset-12 sm:inset-16 rounded-full border border-gold-500/25 animate-orbit-reverse pointer-events-none"></div>
+
+            <!-- Center Core Hub -->
+            <div class="relative z-10 w-32 h-32 sm:w-40 sm:h-40 rounded-full bg-gradient-to-br from-obsidian-800 to-obsidian-950 border-2 border-gold-500/70 shadow-gold-strong flex flex-col items-center justify-center text-center p-4">
+              <span class="text-[10px] tracking-[0.2em] text-gold-400 uppercase font-bold">Closed-Loop</span>
+              <span class="font-display text-sm sm:text-base font-bold text-white mt-1 leading-tight">Strategic<br/>Execution</span>
+              <span id="frameworkActiveCounter" class="text-[11px] text-gold-300 mt-1.5 font-semibold">Stage 01 / 06</span>
+            </div>
+
+            <!-- 6 Orbital Stage Nodes Positioned via JS -->
+            <div id="frameworkOrbitNodes" class="absolute inset-0"></div>
+          </div>
+        </div>
+
+        <!-- Interactive Stage Briefing Panel (Right / Bottom) -->
+        <div class="lg:col-span-6">
+          <div class="exec-card rounded-2xl p-7 sm:p-9 border-gold-500/40 shadow-gold-glow">
+            <div class="flex items-center justify-between gap-4 border-b border-gold-500/20 pb-4">
+              <div>
+                <span id="fwStageTag" class="text-xs font-bold tracking-[0.22em] text-gold-400 uppercase">Stage 01 • Discover</span>
+                <h3 id="fwStageTitle" class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Opportunity &amp; Context Discovery</h3>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="stepFramework(-1)" aria-label="Previous Stage" class="p-2.5 rounded-xl border border-gold-500/30 hover:border-gold-400 text-gold-400 hover:bg-gold-500/10 transition-all">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+                </button>
+                <button onclick="stepFramework(1)" aria-label="Next Stage" class="p-2.5 rounded-xl border border-gold-500/30 hover:border-gold-400 text-gold-400 hover:bg-gold-500/10 transition-all">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <p id="fwStageSummary" class="text-gray-300 text-sm sm:text-base leading-relaxed mt-5">
+              We immerse ourselves in your commercial ecosystem—mapping internal capabilities, stakeholder dynamics, customer pain points, and emerging sector openings across Nigeria and Africa.
+            </p>
+
+            <div class="mt-6 space-y-3">
+              <p class="text-xs font-bold tracking-wider uppercase text-gold-400">Key Execution Activities</p>
+              <ul id="fwStageActivities" class="space-y-2.5 text-sm text-gray-200">
+                <!-- Populated dynamically -->
+              </ul>
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-gold-500/20 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-gray-400 block">Tangible Milestone Output</span>
+                <span id="fwStageOutcome" class="text-sm font-semibold text-gold-300">Opportunity &amp; Readiness Blueprint</span>
+              </div>
+              <a href="#contact" class="btn-gold px-5 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider text-center">
+                Apply Framework
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Pill Selector for Mobile/Accessibility -->
+          <div id="frameworkPills" class="flex flex-wrap gap-2 mt-4"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. INDUSTRIES INTERACTIVE EXPLORER (12 SECTORS)                       -->
+  <!-- ===================================================================== -->
+  <section id="industries" class="py-20 sm:py-28 bg-obsidian-950 border-t border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <p class="text-xs font-bold tracking-[0.25em] text-gold-400 uppercase mb-3">Sector Expertise</p>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+            Industries We <span class="text-gold-foil">Serve</span>
+          </h2>
+          <p class="mt-4 text-gray-300 text-base">
+            Select an industry below to explore how AfriConsult structures commercial growth, operational resilience, and strategic partnerships in that sector.
+          </p>
+        </div>
+        <div class="text-xs text-gold-300 bg-gold-500/10 border border-gold-500/30 px-4 py-2.5 rounded-xl self-start">
+          12 High-Impact African &amp; Global Sectors
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- 12 Sector Selector Grid -->
+        <div id="industriesGrid" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3.5">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Active Sector Deep-Dive Card -->
+        <div class="lg:col-span-5 sticky top-24">
+          <div class="exec-card rounded-2xl p-7 sm:p-8 border-gold-500/45 shadow-gold-glow">
+            <div class="flex items-center justify-between gap-3 mb-4">
+              <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/35 text-[11px] font-bold text-gold-300 uppercase tracking-wider">Sector Advisory Brief</span>
+              <span id="indIndexBadge" class="text-xs font-mono text-gold-400">01 / 12</span>
+            </div>
+
+            <h3 id="indTitle" class="font-display text-2xl font-bold text-white">Energy &amp; Oil and Gas</h3>
+            <p id="indOverview" class="text-sm text-gray-300 leading-relaxed mt-3">
+              Supporting upstream, midstream, downstream, and renewable energy operators with local content strategy, vendor qualification, commercial partnerships, and procurement governance.
+            </p>
+
+            <div class="mt-6 space-y-4">
+              <div class="p-4 rounded-xl bg-obsidian-950/80 border border-gold-500/20">
+                <p class="text-xs font-bold uppercase tracking-wider text-gold-400 mb-1.5">Key Challenges Addressed</p>
+                <p id="indChallenges" class="text-xs sm:text-sm text-gray-300 leading-relaxed">Complex tender compliance, supply chain delays, joint-venture structuring, and cost-control pressures.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-obsidian-950/80 border border-gold-500/20">
+                <p class="text-xs font-bold uppercase tracking-wider text-gold-400 mb-1.5">AfriConsult Value Intervention</p>
+                <p id="indSolutions" class="text-xs sm:text-sm text-gray-300 leading-relaxed">Strategic bid advisory, technical partner sourcing, operational performance analytics, and commercial contract structuring.</p>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-gold-500/20 flex items-center justify-between gap-3">
+              <button onclick="prefillConsultationFromIndustry()" class="btn-gold w-full py-3 px-5 rounded-xl text-xs sm:text-sm font-bold tracking-wide text-center">
+                Consult on This Sector
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. WHY AFRICONSULT (6 PILLARS) + 8. AUTHENTIC BUSINESS IMPACT METRICS -->
+  <!-- ===================================================================== -->
+  <section class="py-20 sm:py-28 bg-obsidian-900 border-t border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Why AfriConsult 6 Pillars -->
+      <div class="max-w-3xl mb-14">
+        <p class="text-xs font-bold tracking-[0.25em] text-gold-400 uppercase mb-3">The AfriConsult Advantage</p>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+          Why Leaders Choose <span class="text-gold-foil">AfriConsult</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Pillar 01 -->
+        <div class="exec-card rounded-2xl p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-display text-3xl font-bold text-gold-foil">01</span>
+            <span class="h-px flex-1 mx-4 bg-gradient-to-r from-gold-500/50 to-transparent"></span>
+            <span class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold">Clarity</span>
+          </div>
+          <h3 class="text-xl font-bold text-white">Strategic Thinking</h3>
+          <p class="text-sm text-gray-300 mt-2.5 leading-relaxed">Decisions built around clear commercial objectives, competitive positioning, and measurable return on capital.</p>
+        </div>
+
+        <!-- Pillar 02 -->
+        <div class="exec-card rounded-2xl p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-display text-3xl font-bold text-gold-foil">02</span>
+            <span class="h-px flex-1 mx-4 bg-gradient-to-r from-gold-500/50 to-transparent"></span>
+            <span class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold">Precision</span>
+          </div>
+          <h3 class="text-xl font-bold text-white">Data-Driven Decisions</h3>
+          <p class="text-sm text-gray-300 mt-2.5 leading-relaxed">We deploy rigorous business intelligence, financial modelling, and market analytics rather than guesswork or assumptions.</p>
+        </div>
+
+        <!-- Pillar 03 -->
+        <div class="exec-card rounded-2xl p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-display text-3xl font-bold text-gold-foil">03</span>
+            <span class="h-px flex-1 mx-4 bg-gradient-to-r from-gold-500/50 to-transparent"></span>
+            <span class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold">Delivery</span>
+          </div>
+          <h3 class="text-xl font-bold text-white">Practical Execution</h3>
+          <p class="text-sm text-gray-300 mt-2.5 leading-relaxed">Focused relentlessly on turning boardroom strategies into structured operational milestones and tangible revenue actions.</p>
+        </div>
+
+        <!-- Pillar 04 -->
+        <div class="exec-card rounded-2xl p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-display text-3xl font-bold text-gold-foil">04</span>
+            <span class="h-px flex-1 mx-4 bg-gradient-to-r from-gold-500/50 to-transparent"></span>
+            <span class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold">Context</span>
+          </div>
+          <h3 class="text-xl font-bold text-white">African Market Insight</h3>
+          <p class="text-sm text-gray-300 mt-2.5 leading-relaxed">Deep understanding of regulatory, infrastructural, commercial, and cultural realities when scaling across Nigeria and Africa.</p>
+        </div>
+
+        <!-- Pillar 05 -->
+        <div class="exec-card rounded-2xl p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-display text-3xl font-bold text-gold-foil">05</span>
+            <span class="h-px flex-1 mx-4 bg-gradient-to-r from-gold-500/50 to-transparent"></span>
+            <span class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold">Alignment</span>
+          </div>
+          <h3 class="text-xl font-bold text-white">Partnership Mindset</h3>
+          <p class="text-sm text-gray-300 mt-2.5 leading-relaxed">We work shoulder-to-shoulder alongside executives and teams rather than simply handing over static slide decks.</p>
+        </div>
+
+        <!-- Pillar 06 -->
+        <div class="exec-card rounded-2xl p-7">
+          <div class="flex items-center justify-between mb-4">
+            <span class="font-display text-3xl font-bold text-gold-foil">06</span>
+            <span class="h-px flex-1 mx-4 bg-gradient-to-r from-gold-500/50 to-transparent"></span>
+            <span class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold">Longevity</span>
+          </div>
+          <h3 class="text-xl font-bold text-white">Sustainable Growth</h3>
+          <p class="text-sm text-gray-300 mt-2.5 leading-relaxed">We prioritise governance, repeatable processes, and resilient systems capable of supporting multi-year expansion.</p>
+        </div>
+      </div>
+
+      <!-- 8. BUSINESS IMPACT / METRICS (STRICT AUTHENTICITY: NO FABRICATED NUMBERS) -->
+      <div class="mt-20 rounded-3xl border border-gold-500/35 bg-gradient-to-br from-obsidian-800 via-obsidian-950 to-obsidian-900 p-8 sm:p-11 relative overflow-hidden">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 border-b border-gold-500/20">
+          <div>
+            <span class="text-xs font-bold tracking-[0.22em] text-gold-400 uppercase">Verified Impact Ledger</span>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Business Impact &amp; Trajectory</h3>
+            <p class="text-xs sm:text-sm text-gray-400 mt-1">Live CMS-managed performance indicators. Verified figures are published strictly upon audit confirmation.</p>
+          </div>
+          <button onclick="openAdminModal('metrics')" class="self-start md:self-auto px-4 py-2 rounded-xl border border-gold-500/40 bg-gold-500/10 text-xs font-semibold text-gold-300 hover:bg-gold-500/20 transition-all">
+            Update Metrics in CMS
+          </button>
+        </div>
+
+        <div id="metricsDisplayGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8">
+          <!-- Rendered dynamically from CMS state (defaults to "Growing every day") -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 9. CLIENTS & STRATEGIC PARTNERS + CASE STUDIES PORTFOLIO              -->
+  <!-- ===================================================================== -->
+  <section id="clients" class="py-20 sm:py-28 bg-obsidian-950 border-t border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Clients & Strategic Partners (Strict No-Fabrication Rule) -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-bold tracking-[0.25em] text-gold-400 uppercase mb-2">Trusted Relationships</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">
+            Clients &amp; <span class="text-gold-foil">Strategic Partners</span>
+          </h2>
+          <p class="text-sm text-gray-400 mt-2 max-w-2xl">
+            Client identities and partner emblems are published strictly following formal disclosure approval. Administrators can onboard verified logos via the CMS.
+          </p>
+        </div>
+        <button onclick="openAdminModal('clients')" class="self-start md:self-auto px-4 py-2.5 rounded-xl border border-gold-500/40 hover:border-gold-400 text-xs font-semibold text-gold-300 bg-obsidian-800 transition-all">
+          + Manage Client Logos in CMS
+        </button>
+      </div>
+
+      <div class="space-y-10">
+        <!-- Selected Clients -->
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-[0.22em] text-gold-400 mb-4">Selected Clients</h3>
+          <div id="selectedClientsGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+            <!-- Rendered dynamically; tasteful "Client Logo" placeholders until added in CMS -->
+          </div>
+        </div>
+
+        <!-- Strategic Partners -->
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-[0.22em] text-gold-400 mb-4">Strategic Partners</h3>
+          <div id="strategicPartnersGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+            <!-- Rendered dynamically; tasteful "Client Logo" / Partner placeholders until added in CMS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- CASE STUDIES PORTFOLIO (Challenge -> Strategy -> Execution -> Result) -->
+      <div class="mt-24 pt-16 border-t border-gold-500/20">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold tracking-[0.22em] text-gold-400 uppercase">Engagement Architecture</span>
+            <h3 class="font-display text-2xl sm:text-4xl font-bold text-white mt-1">Case Studies &amp; Execution Mandates</h3>
+            <p class="text-sm text-gray-400 mt-2 max-w-2xl">Structured in our signature <span class="text-gold-300">Challenge → Strategy → Execution → Result</span> format. Filter by sector or service capability.</p>
+          </div>
+
+          <!-- Filters -->
+          <div class="flex flex-wrap items-center gap-3">
+            <select id="caseIndustryFilter" onchange="renderCaseStudies()" aria-label="Filter Case Studies by Industry" class="px-3.5 py-2.5 rounded-xl bg-obsidian-800 border border-gold-500/35 text-xs sm:text-sm text-gray-200 focus:outline-none focus:border-gold-400">
+              <option value="ALL">All Industries</option>
+              <option value="Energy & Oil and Gas">Energy &amp; Oil and Gas</option>
+              <option value="Logistics & Transportation">Logistics &amp; Transportation</option>
+              <option value="SMEs & Startups">SMEs &amp; Startups</option>
+              <option value="Procurement & Supply Chain">Procurement &amp; Supply Chain</option>
+            </select>
+
+            <select id="caseServiceFilter" onchange="renderCaseStudies()" aria-label="Filter Case Studies by Service" class="px-3.5 py-2.5 rounded-xl bg-obsidian-800 border border-gold-500/35 text-xs sm:text-sm text-gray-200 focus:outline-none focus:border-gold-400">
+              <option value="ALL">All Services</option>
+              <option value="Business Development">Business Development</option>
+              <option value="Business Analytics">Business Analytics</option>
+              <option value="Procurement & Sourcing">Procurement &amp; Sourcing</option>
+              <option value="SME Growth & Scaling">SME Growth &amp; Scaling</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="caseStudiesGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 10. TESTIMONIALS / CUSTOMER REVIEWS (AUTHENTICITY RULE + REVIEW FORM) -->
+  <!-- ===================================================================== -->
+  <section id="testimonials" class="py-20 sm:py-28 bg-obsidian-900 border-t border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <p class="text-xs font-bold tracking-[0.25em] text-gold-400 uppercase mb-2">Client Endorsements</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">
+            Verified <span class="text-gold-foil">Testimonials</span>
+          </h2>
+          <p class="text-sm text-gray-400 mt-2 max-w-2xl">
+            Every endorsement published here undergoes executive verification and formal client publication approval.
+          </p>
+        </div>
+
+        <button onclick="openReviewModal()" class="btn-gold px-6 py-3 rounded-xl text-xs sm:text-sm font-bold tracking-wide inline-flex items-center gap-2 self-start md:self-auto">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+          <span>Leave a Review</span>
+        </button>
+      </div>
+
+      <!-- Testimonial Carousel Frame -->
+      <div class="exec-card rounded-3xl p-8 sm:p-12 relative overflow-hidden border-gold-500/35">
+        <div class="absolute top-6 right-8 font-display text-7xl text-gold-500/10 select-none pointer-events-none">&ldquo;</div>
+        
+        <div id="testimonialCarouselContent" class="max-w-3xl mx-auto text-center space-y-6">
+          <!-- Populated dynamically: shows authentic placeholder "Verified client testimonial will appear here." until approved reviews exist -->
+        </div>
+
+        <div id="testimonialControls" class="flex items-center justify-center gap-3 mt-8">
+          <!-- Carousel dots/arrows populated by JS -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 11. INSIGHTS / BUSINESS INTELLIGENCE BLOG + NEWSLETTER                -->
+  <!-- ===================================================================== -->
+  <section id="insights" class="py-20 sm:py-28 bg-obsidian-950 border-t border-gold-500/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <p class="text-xs font-bold tracking-[0.25em] text-gold-400 uppercase mb-2">Thought Leadership</p>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+            Insights &amp; <span class="text-gold-foil">Executive Briefings</span>
+          </h2>
+        </div>
+
+        <!-- Search Input -->
+        <div class="relative w-full lg:w-80">
+          <input type="text" id="insightSearchInput" oninput="renderInsights()" placeholder="Search strategy, analytics, procurement..." class="w-full pl-10 pr-4 py-3 rounded-xl bg-obsidian-800 border border-gold-500/30 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400" />
+          <svg class="w-4 h-4 text-gold-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35"/></svg>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div id="insightCategoryPills" class="flex flex-wrap gap-2 mb-10">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Articles Grid -->
+      <div id="insightsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Newsletter: AfriConsult Business Intelligence -->
+      <div class="mt-16 rounded-3xl border border-gold-500/40 bg-gradient-to-r from-obsidian-850 via-obsidian-900 to-obsidian-850 p-8 sm:p-11">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 space-y-2.5">
+            <span class="text-xs font-bold tracking-[0.22em] text-gold-400 uppercase">Executive Dispatch</span>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-white">AfriConsult Business Intelligence</h3>
+            <p class="text-sm sm:text-base text-gray-300">
+              Get practical business insights, market opportunities and strategic growth ideas delivered to your inbox.
+            </p>
+          </div>
+
+          <form id="newsletterForm" onsubmit="handleNewsletterSubmit(event)" class="lg:col-span-6 space-y-3">
+            <div class="grid sm:grid-cols-2 gap-3">
+              <input type="text" id="nlName" required placeholder="Your Full Name" class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400" />
+              <input type="email" id="nlEmail" required placeholder="Work or Personal Email" class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400" />
+            </div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
+              <label class="inline-flex items-start gap-2.5 text-xs text-gray-400 cursor-pointer">
+                <input type="checkbox" id="nlConsent" required class="mt-0.5 rounded border-gold-500/40 bg-obsidian-950 text-gold-500 focus:ring-gold-500" />
+                <span>I consent to receive strategic briefings in line with AfriConsult's privacy policy.</span>
+              </label>
+              <button type="submit" class="btn-gold px-6 py-3 rounded-xl text-xs sm:text-sm font-bold tracking-wide shrink-0">
+                Subscribe
+              </button>
+            </div>
+            <p id="newsletterFeedback" class="hidden text-xs text-gold-300 font-medium pt-1"></p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 12. LEAD GENERATION CONSULTATION FORM, CONTACT DETAILS & QR CODE      -->
+  <!-- ===================================================================== -->
+  <section id="contact" class="py-20 sm:py-28 bg-obsidian-900 border-t border-gold-500/15 african-geo-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="max-w-3xl mb-14">
+        <p class="text-xs font-bold tracking-[0.25em] text-gold-400 uppercase mb-3">Engage Our Practice</p>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+          Initiate a <span class="text-gold-foil">Strategic Consultation</span>
+        </h2>
+        <p class="mt-4 text-gray-300 text-base sm:text-lg">
+          Share your business objectives or operational challenges below. Your brief is routed directly to the relevant AfriConsult practice lead with instant WhatsApp follow-up capability.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- Intelligent Multi-Field Consultation Form (7 Cols) -->
+        <div class="lg:col-span-7">
+          <div class="exec-card rounded-3xl p-7 sm:p-9 border-gold-500/35">
+            <form id="consultationForm" onsubmit="handleConsultationSubmit(event)" class="space-y-5">
+              
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="leadName" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">Full Name *</label>
+                  <input type="text" id="leadName" required placeholder="e.g. Chinedu Okafor" class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400" />
+                </div>
+                <div>
+                  <label for="leadCompany" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">Company / Organisation *</label>
+                  <input type="text" id="leadCompany" required placeholder="Company Name" class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="leadEmail" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">Email Address *</label>
+                  <input type="email" id="leadEmail" required placeholder="name@company.com" class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400" />
+                </div>
+                <div>
+                  <label for="leadPhone" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">Phone / WhatsApp *</label>
+                  <input type="tel" id="leadPhone" required placeholder="+234 800 000 0000" class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="leadIndustry" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">Industry Sector *</label>
+                  <select id="leadIndustry" required class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white focus:outline-none focus:border-gold-400">
+                    <option value="">Select Industry</option>
+                    <option>Energy &amp; Oil and Gas</option>
+                    <option>Marine &amp; Offshore</option>
+                    <option>Technology</option>
+                    <option>Logistics &amp; Transportation</option>
+                    <option>Agriculture &amp; Agribusiness</option>
+                    <option>Construction</option>
+                    <option>Professional Services</option>
+                    <option>SMEs &amp; Startups</option>
+                    <option>Real Estate</option>
+                    <option>Procurement &amp; Supply Chain</option>
+                    <option>Financial Services</option>
+                    <option>Retail &amp; Consumer Businesses</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="leadSize" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">Company Size</label>
+                  <select id="leadSize" class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white focus:outline-none focus:border-gold-400">
+                    <option>1 – 10 Employees (Early / Boutique)</option>
+                    <option>11 – 50 Employees (Growing SME)</option>
+                    <option>51 – 250 Employees (Mid-Market)</option>
+                    <option>250+ Employees (Enterprise / Institution)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="leadService" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">Service Required *</label>
+                  <select id="leadService" required class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white focus:outline-none focus:border-gold-400">
+                    <option value="">Select Primary Service</option>
+                    <option>Business Development</option>
+                    <option>Business Analytics</option>
+                    <option>Strategic Consulting</option>
+                    <option>Business Management</option>
+                    <option>Procurement &amp; Sourcing</option>
+                    <option>Market &amp; Opportunity Analysis</option>
+                    <option>Digital Business Solutions</option>
+                    <option>SME Growth &amp; Scaling</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="leadScope" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">Estimated Project Scope</label>
+                  <select id="leadScope" class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white focus:outline-none focus:border-gold-400">
+                    <option>Advisory Diagnostic / Quick Assessment</option>
+                    <option>Short-Term Project (1 – 3 Months)</option>
+                    <option>Strategic Transformation (3 – 6 Months)</option>
+                    <option>Retained Growth &amp; Execution Partner</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="leadContactMethod" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">Preferred Contact Method</label>
+                  <select id="leadContactMethod" class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white focus:outline-none focus:border-gold-400">
+                    <option>WhatsApp Executive Thread</option>
+                    <option>Phone Call</option>
+                    <option>Email Briefing</option>
+                    <option>Virtual / In-Person Meeting (Lekki, Lagos)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="leadTime" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">Preferred Consultation Time</label>
+                  <input type="text" id="leadTime" placeholder="e.g. Weekdays 10:00 AM – 2:00 PM WAT" class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400" />
+                </div>
+              </div>
+
+              <div>
+                <label for="leadChallenge" class="block text-xs font-semibold uppercase tracking-wider text-gray-300 mb-1.5">Business Challenge or Opportunity Brief *</label>
+                <textarea id="leadChallenge" rows="4" required placeholder="Describe your current growth goals, operational bottlenecks, procurement needs, or market expansion plans..." class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400"></textarea>
+              </div>
+
+              <button type="submit" class="btn-gold w-full py-4 px-6 rounded-xl font-bold text-sm sm:text-base tracking-wide flex items-center justify-center gap-2">
+                <span>Submit Consultation Brief</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </button>
+            </form>
+
+            <!-- Post-Submission Confirmation & WhatsApp Handoff Box -->
+            <div id="consultationSuccessBox" class="hidden mt-6 p-6 rounded-2xl border border-gold-500/60 bg-obsidian-950 space-y-4">
+              <div class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-full bg-gold-500/20 border border-gold-400 flex items-center justify-center text-gold-300 shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <div>
+                  <h4 class="text-lg font-bold text-white">Consultation Brief Logged &amp; Routed</h4>
+                  <p id="consultationRouteSummary" class="text-xs sm:text-sm text-gray-300 mt-1"></p>
+                </div>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                <a id="consultationWhatsAppLink" href="https://wa.me/2348104030653" target="_blank" rel="noopener noreferrer" class="btn-gold px-5 py-3 rounded-xl text-xs sm:text-sm font-bold text-center flex-1">
+                  Continue Immediately on WhatsApp
+                </a>
+                <button onclick="resetConsultationForm()" class="px-5 py-3 rounded-xl border border-gold-500/35 text-xs sm:text-sm text-gray-300 hover:text-white">
+                  Submit Another Brief
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Corporate Contact Information, Map & QR Code (5 Cols) -->
+        <div class="lg:col-span-5 space-y-6">
+          
+          <!-- Official Contact Card -->
+          <div class="exec-card rounded-3xl p-7 sm:p-8 space-y-5">
+            <div>
+              <span class="text-xs font-bold tracking-[0.22em] text-gold-400 uppercase">Corporate Office</span>
+              <h3 class="font-display text-2xl font-bold text-white mt-1">AfriConsult ENTERPRISE</h3>
+              <p class="text-xs text-gold-300 tracking-wider uppercase mt-0.5">Strategic Business Scaling</p>
+            </div>
+
+            <div class="space-y-4 text-sm text-gray-300 pt-2 border-t border-gold-500/20">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-gray-400">Executive Contact</p>
+                <p class="font-semibold text-white mt-0.5">Edem O. Effiong</p>
+                <p class="text-xs text-gold-300/90">Business Analyst • Business Development Executive • Executive Director</p>
+              </div>
+
+              <div>
+                <p class="text-xs uppercase tracking-wider text-gray-400">Office Location</p>
+                <p class="text-white mt-0.5">Balogun Estate Road, Balogun Town, Lekki, Lagos State, Nigeria</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-gray-400">Phone &amp; WhatsApp</p>
+                  <a href="tel:+2348104030653" class="text-white hover:text-gold-400 font-medium block mt-0.5">+234 810 403 0653</a>
+                </div>
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-gray-400">Official Website</p>
+                  <a href="https://www.africon.ng" target="_blank" rel="noopener noreferrer" class="text-gold-300 hover:text-gold-200 font-medium block mt-0.5">www.africon.ng</a>
+                </div>
+              </div>
+
+              <div>
+                <p class="text-xs uppercase tracking-wider text-gray-400">Email</p>
+                <a href="mailto:africonenterprise@gmail.com" class="text-white hover:text-gold-400 font-medium block mt-0.5">africonenterprise@gmail.com</a>
+              </div>
+
+              <div>
+                <p class="text-xs uppercase tracking-wider text-gray-400">Business Hours</p>
+                <p class="text-gray-200 mt-0.5">Monday – Friday: 8:30 AM – 6:00 PM (WAT) • Sat: By Executive Appointment</p>
+              </div>
+            </div>
+
+            <!-- Interactive Lekki Lagos Map Frame -->
+            <div class="rounded-2xl overflow-hidden border border-gold-500/30 h-44 bg-obsidian-950 relative">
+              <iframe
+                title="AfriConsult Enterprise Lekki Lagos Location"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=3.5300%2C6.4300%2C3.6200%2C6.4900&amp;layer=mapnik&amp;marker=6.4600%2C3.5750"
+                class="w-full h-full opacity-80 contrast-125 grayscale invert"
+                loading="lazy">
+              </iframe>
+              <a href="https://maps.google.com/?q=Balogun+Estate+Road,+Balogun+Town,+Lekki,+Lagos,+Nigeria" target="_blank" rel="noopener noreferrer" class="absolute bottom-2.5 right-2.5 px-3 py-1.5 rounded-lg bg-obsidian-950/90 border border-gold-500/50 text-[11px] font-semibold text-gold-300 hover:bg-gold-500 hover:text-obsidian-950 transition-all">
+                Open in Google Maps ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- 13. QR CODE COMPONENT: SCAN TO CONNECT WITH AFRICONSULT -->
+          <div id="qr-connect" class="exec-card rounded-3xl p-7 border-gold-500/45 flex flex-col sm:flex-row items-center gap-6">
+            <!-- Crisp Geometric QR Code SVG -->
+            <div class="p-3.5 rounded-2xl bg-white border-2 border-gold-500 shrink-0 shadow-gold-glow">
+              <svg id="afriQrSvg" class="w-28 h-28" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scan to Connect With AfriConsult Enterprise QR Code">
+                <rect width="120" height="120" fill="#FFFFFF"/>
+                <!-- Position Markers -->
+                <rect x="8" y="8" width="30" height="30" stroke="#070709" stroke-width="5"/>
+                <rect x="16" y="16" width="14" height="14" fill="#070709"/>
+                <rect x="82" y="8" width="30" height="30" stroke="#070709" stroke-width="5"/>
+                <rect x="90" y="16" width="14" height="14" fill="#070709"/>
+                <rect x="8" y="82" width="30" height="30" stroke="#070709" stroke-width="5"/>
+                <rect x="16" y="90" width="14" height="14" fill="#070709"/>
+                <!-- Matrix Data Pattern -->
+                <rect x="46" y="10" width="6" height="6" fill="#070709"/>
+                <rect x="58" y="10" width="6" height="12" fill="#070709"/>
+                <rect x="70" y="16" width="6" height="6" fill="#070709"/>
+                <rect x="46" y="28" width="12" height="6" fill="#070709"/>
+                <rect x="64" y="28" width="6" height="12" fill="#070709"/>
+                <rect x="10" y="46" width="12" height="6" fill="#070709"/>
+                <rect x="28" y="46" width="6" height="12" fill="#070709"/>
+                <rect x="10" y="64" width="6" height="12" fill="#070709"/>
+                <rect x="22" y="64" width="12" height="6" fill="#070709"/>
+                <rect x="82" y="46" width="12" height="6" fill="#070709"/>
+                <rect x="100" y="46" width="12" height="12" fill="#070709"/>
+                <rect x="82" y="64" width="6" height="12" fill="#070709"/>
+                <rect x="94" y="70" width="18" height="6" fill="#070709"/>
+                <rect x="46" y="82" width="6" height="18" fill="#070709"/>
+                <rect x="58" y="88" width="12" height="6" fill="#070709"/>
+                <rect x="76" y="82" width="12" height="6" fill="#070709"/>
+                <rect x="94" y="88" width="6" height="18" fill="#070709"/>
+                <rect x="106" y="94" width="6" height="18" fill="#070709"/>
+                <rect x="58" y="106" width="18" height="6" fill="#070709"/>
+                <!-- Center Gold Emblem -->
+                <rect x="44" y="44" width="32" height="32" rx="6" fill="#070709"/>
+                <polygon points="60,48 70,54 70,66 60,72 50,66 50,54" stroke="#D4AF37" stroke-width="2"/>
+                <text x="60" y="63" text-anchor="middle" fill="#F3E5AB" font-size="10" font-weight="bold" font-family="sans-serif">A</text>
+              </svg>
+            </div>
+            <div class="space-y-2 text-center sm:text-left">
+              <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold-400">Digital Business Card</span>
+              <h4 class="font-display text-lg font-bold text-white">Scan to Connect With AfriConsult</h4>
+              <p id="qrDestinationLabel" class="text-xs text-gray-300 leading-relaxed">
+                Instant mobile handoff to AfriConsult Enterprise official WhatsApp &amp; advisory desk (+234 810 403 0653).
+              </p>
+              <div class="pt-1 flex flex-wrap justify-center sm:justify-start gap-2">
+                <a id="qrDirectHref" href="https://wa.me/2348104030653" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-gold-300 hover:text-gold-200 underline underline-offset-4">
+                  Open Destination Link ↗
+                </a>
+                <button onclick="copyContactVCard()" class="text-xs font-semibold text-gray-400 hover:text-white">
+                  • Copy Contact Card
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 14. PREMIUM BLACK FOOTER                                              -->
+  <!-- ===================================================================== -->
+  <footer class="bg-obsidian-950 border-t border-gold-500/25 pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-gold-500/15">
+        
+        <!-- Brand Column -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-obsidian-800 border border-gold-500/50 flex items-center justify-center">
+              <span class="font-display font-bold text-gold-400 text-lg">A</span>
+            </div>
+            <div>
+              <span class="font-display font-bold text-xl text-white tracking-wider">AfriConsult</span>
+              <span class="text-xs font-semibold tracking-[0.2em] text-gold-400 uppercase ml-1">ENTERPRISE</span>
+              <p class="text-[11px] tracking-[0.18em] text-gray-400 uppercase">Strategic Business Scaling</p>
+            </div>
+          </div>
+          <p class="text-sm text-gray-400 leading-relaxed max-w-md">
+            Helping organisations across Nigeria and Africa transform ideas, strengthen operations, unlock commercial opportunities, and scale with clarity and measurable execution.
+          </p>
+          <p class="text-xs text-gray-400">
+            Balogun Estate Road, Balogun Town, Lekki, Lagos State, Nigeria
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="#about" class="hover:text-gold-300 transition-colors">About Us</a></li>
+            <li><a href="#services" class="hover:text-gold-300 transition-colors">Services</a></li>
+            <li><a href="#solutions" class="hover:text-gold-300 transition-colors">Growth Framework</a></li>
+            <li><a href="#industries" class="hover:text-gold-300 transition-colors">Industries</a></li>
+            <li><a href="#insights" class="hover:text-gold-300 transition-colors">Insights</a></li>
+            <li><a href="#clients" class="hover:text-gold-300 transition-colors">Clients</a></li>
+            <li><a href="#contact" class="hover:text-gold-300 transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Core Practices -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Practices</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="#services" class="hover:text-gold-300 transition-colors">Business Development</a></li>
+            <li><a href="#services" class="hover:text-gold-300 transition-colors">Business Analytics</a></li>
+            <li><a href="#services" class="hover:text-gold-300 transition-colors">Strategic Consulting</a></li>
+            <li><a href="#services" class="hover:text-gold-300 transition-colors">Procurement &amp; Sourcing</a></li>
+            <li><a href="#services" class="hover:text-gold-300 transition-colors">SME Growth &amp; Scaling</a></li>
+          </ul>
+        </div>
+
+        <!-- Direct Channels & Governance -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Connect &amp; Legal</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="https://wa.me/2348104030653" target="_blank" rel="noopener noreferrer" class="hover:text-gold-300 transition-colors">WhatsApp: +234 810 403 0653</a></li>
+            <li><a href="tel:+2348104030653" class="hover:text-gold-300 transition-colors">Phone: +234 810 403 0653</a></li>
+            <li><a href="mailto:africonenterprise@gmail.com" class="hover:text-gold-300 transition-colors">africonenterprise@gmail.com</a></li>
+            <li><button onclick="openLegalModal('privacy')" class="hover:text-gold-300 transition-colors">Privacy Policy</button></li>
+            <li><button onclick="openLegalModal('terms')" class="hover:text-gold-300 transition-colors">Terms of Engagement</button></li>
+            <li><button onclick="openAdminModal()" class="text-gold-400/80 hover:text-gold-300 transition-colors">Admin CMS Portal</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+        <p>© AfriConsult Enterprise. All Rights Reserved.</p>
+        <p>africon.ng • Lekki, Lagos State, Nigeria</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 15. FLOATING "ASK AFRICONSULT AI" & WHATSAPP BUSINESS ASSISTANT       -->
+  <!-- ===================================================================== -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+    
+    <!-- AI Assistant Drawer Window -->
+    <div id="aiChatWindow" class="hidden mb-3 w-[calc(100vw-2.5rem)] sm:w-[400px] rounded-2xl bg-obsidian-900 border border-gold-500/50 shadow-2xl overflow-hidden flex flex-col max-h-[82vh]">
+      
+      <!-- Header -->
+      <div class="px-5 py-4 bg-gradient-to-r from-obsidian-950 via-obsidian-850 to-obsidian-950 border-b border-gold-500/30 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-gold-500/15 border border-gold-500/50 flex items-center justify-center text-gold-400 font-display font-bold">
+            A
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h3 class="text-sm font-bold text-white">AfriConsult AI Advisor</h3>
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            </div>
+            <p class="text-[11px] text-gold-300">Connected to WhatsApp Business Desk</p>
+          </div>
+        </div>
+        <button onclick="toggleAIChat(false)" aria-label="Close AI Assistant" class="p-1.5 rounded-lg text-gray-400 hover:text-white hover:bg-obsidian-800">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Messages Feed -->
+      <div id="aiMessagesFeed" class="p-4 space-y-3 overflow-y-auto flex-1 min-h-[260px] max-h-[360px] bg-obsidian-950/70 text-xs sm:text-sm">
+        <!-- Populated with Welcome Message & 7 Interactive WhatsApp Options -->
+      </div>
+
+      <!-- Quick Menu Bar -->
+      <div class="px-3 py-2 bg-obsidian-900 border-t border-gold-500/20 flex items-center justify-between gap-2">
+        <button onclick="resetAIConversation()" class="text-[11px] text-gold-300 hover:text-gold-200 font-semibold px-2 py-1 rounded hover:bg-gold-500/10">
+          ☰ Main Menu (1–7)
+        </button>
+        <a id="aiWhatsAppHandoffBtn" href="https://wa.me/2348104030653?text=Welcome%20to%20AfriConsult%20Enterprise.%20I%20would%20like%20to%20speak%20with%20a%20consultant." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600/20 border border-emerald-500/40 text-emerald-300 hover:bg-emerald-600/30 text-[11px] font-semibold transition-all">
+          <span>Chat on WhatsApp</span>
+          <span>↗</span>
+        </a>
+      </div>
+
+      <!-- Text Input -->
+      <form onsubmit="handleAIChatInput(event)" class="p-3 bg-obsidian-900 border-t border-gold-500/25 flex items-center gap-2">
+        <input type="text" id="aiUserInput" placeholder="Type a number (1–7) or ask a question..." class="flex-1 px-3.5 py-2.5 rounded-xl bg-obsidian-950 border border-gold-500/30 text-xs sm:text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400" />
+        <button type="submit" aria-label="Send Message" class="btn-gold p-2.5 rounded-xl shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- Floating Trigger Pill -->
+    <button onclick="toggleAIChat()" class="btn-gold px-5 py-3.5 rounded-full shadow-gold-strong flex items-center gap-2.5 font-bold text-xs sm:text-sm tracking-wide border border-gold-200/50">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+      <span>Ask AfriConsult AI</span>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODALS: SERVICE DETAIL, ARTICLE READER, LEAVE REVIEW, ADMIN CMS, LEGAL-->
+  <!-- ===================================================================== -->
+
+  <!-- Service Detail Modal -->
+  <div id="serviceModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-obsidian-900 border border-gold-500/50 rounded-3xl max-w-2xl w-full p-7 sm:p-9 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+      <button onclick="closeModal('serviceModal')" aria-label="Close Modal" class="absolute top-5 right-5 p-2 rounded-xl bg-obsidian-800 text-gray-400 hover:text-white">✕</button>
+      <span class="text-xs font-bold tracking-[0.22em] text-gold-400 uppercase">AfriConsult Practice Area</span>
+      <h3 id="modalServiceTitle" class="font-display text-2xl sm:text-3xl font-bold text-white mt-1"></h3>
+      <p id="modalServiceDesc" class="text-sm sm:text-base text-gray-300 mt-3 leading-relaxed"></p>
+      
+      <div class="mt-6 space-y-4">
+        <div class="p-4 rounded-2xl bg-obsidian-950 border border-gold-500/25">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-gold-400 mb-2">Key Deliverables &amp; Scope</h4>
+          <ul id="modalServiceDeliverables" class="space-y-2 text-sm text-gray-200"></ul>
+        </div>
+        <div class="p-4 rounded-2xl bg-obsidian-950 border border-gold-500/25">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-gold-400 mb-1">Ideal Engagement Trigger</h4>
+          <p id="modalServiceIdeal" class="text-sm text-gray-300"></p>
+        </div>
+      </div>
+
+      <div class="mt-7 flex flex-col sm:flex-row gap-3">
+        <button id="modalServiceRequestBtn" class="btn-gold flex-1 py-3.5 px-5 rounded-xl text-sm font-bold text-center">
+          Request This Service
+        </button>
+        <button onclick="closeModal('serviceModal')" class="px-5 py-3.5 rounded-xl border border-gold-500/30 text-sm text-gray-300 hover:text-white">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Insight Article Reader Modal -->
+  <div id="articleModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-obsidian-900 border border-gold-500/50 rounded-3xl max-w-2xl w-full p-7 sm:p-9 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+      <button onclick="closeModal('articleModal')" aria-label="Close Article" class="absolute top-5 right-5 p-2 rounded-xl bg-obsidian-800 text-gray-400 hover:text-white">✕</button>
+      <span id="modalArticleCategory" class="text-xs font-bold tracking-[0.22em] text-gold-400 uppercase"></span>
+      <h3 id="modalArticleTitle" class="font-display text-2xl sm:text-3xl font-bold text-white mt-2"></h3>
+      <p id="modalArticleMeta" class="text-xs text-gray-400 mt-2 pb-4 border-b border-gold-500/20"></p>
+      <div id="modalArticleBody" class="mt-5 space-y-4 text-sm sm:text-base text-gray-300 leading-relaxed"></div>
+      <div class="mt-7 pt-4 border-t border-gold-500/20 flex items-center justify-between gap-3">
+        <button onclick="shareCurrentArticle()" class="px-4 py-2.5 rounded-xl border border-gold-500/40 text-xs font-semibold text-gold-300 hover:bg-gold-500/10">
+          Copy Article Link
+        </button>
+        <a href="#contact" onclick="closeModal('articleModal')" class="btn-gold px-5 py-2.5 rounded-xl text-xs font-bold">
+          Discuss With Our Team
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Leave a Review Modal (Submits to Admin Approval Queue) -->
+  <div id="reviewModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-obsidian-900 border border-gold-500/50 rounded-3xl max-w-lg w-full p-7 sm:p-8 relative shadow-2xl">
+      <button onclick="closeModal('reviewModal')" aria-label="Close Review Form" class="absolute top-5 right-5 p-2 rounded-xl bg-obsidian-800 text-gray-400 hover:text-white">✕</button>
+      <span class="text-xs font-bold tracking-[0.22em] text-gold-400 uppercase">Client Verification Portal</span>
+      <h3 class="font-display text-2xl font-bold text-white mt-1">Submit a Client Review</h3>
+      <p class="text-xs text-gray-400 mt-1">Reviews are verified by AfriConsult administrators prior to public publication.</p>
+
+      <form id="leaveReviewForm" onsubmit="handleReviewSubmit(event)" class="mt-5 space-y-4">
+        <div class="grid sm:grid-cols-2 gap-3">
+          <input type="text" id="revName" required placeholder="Your Full Name *" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white" />
+          <input type="text" id="revRole" required placeholder="Position / Title *" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white" />
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <input type="text" id="revCompany" required placeholder="Company Name *" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white" />
+          <input type="text" id="revLocation" required placeholder="City, Country *" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white" />
+        </div>
+        <textarea id="revText" rows="4" required placeholder="Share your experience working with AfriConsult Enterprise... *" class="w-full px-3.5 py-2.5 rounded-xl bg-obsidian-950 border border-gold-500/30 text-sm text-white"></textarea>
+        <label class="flex items-start gap-2 text-xs text-gray-400">
+          <input type="checkbox" required class="mt-0.5 rounded border-gold-500/40 bg-obsidian-950" />
+          <span>I confirm I am an authorised representative of the company above and grant permission to publish this testimonial upon verification.</span>
+        </label>
+        <button type="submit" class="btn-gold w-full py-3 rounded-xl text-sm font-bold">Submit for Verification</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin CMS & Analytics Modal -->
+  <div id="adminModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-obsidian-900 border border-gold-500/60 rounded-3xl max-w-4xl w-full p-6 sm:p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-gold-500/25 pb-4 mb-6">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-gold-400">Role-Based Control Preview</span>
+          <h3 class="font-display text-xl sm:text-2xl font-bold text-white">AfriConsult Admin CMS &amp; Analytics</h3>
+        </div>
+        <button onclick="closeModal('adminModal')" class="p-2 rounded-xl bg-obsidian-800 text-gray-400 hover:text-white">✕</button>
+      </div>
+
+      <!-- CMS Tabs -->
+      <div class="flex flex-wrap gap-2 mb-6">
+        <button onclick="switchCmsTab('metrics')" id="cmsTabBtn-metrics" class="cms-tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-gold-500 text-obsidian-950">Impact Metrics</button>
+        <button onclick="switchCmsTab('clients')" id="cmsTabBtn-clients" class="cms-tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-obsidian-800 text-gray-300">Clients &amp; Partners</button>
+        <button onclick="switchCmsTab('reviews')" id="cmsTabBtn-reviews" class="cms-tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-obsidian-800 text-gray-300">Testimonial Queue</button>
+        <button onclick="switchCmsTab('leads')" id="cmsTabBtn-leads" class="cms-tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-obsidian-800 text-gray-300">Leads &amp; Analytics</button>
+        <button onclick="switchCmsTab('qr')" id="cmsTabBtn-qr" class="cms-tab-btn px-4 py-2 rounded-xl text-xs font-bold bg-obsidian-800 text-gray-300">QR Destination</button>
+      </div>
+
+      <!-- Tab: Impact Metrics Editor -->
+      <div id="cmsPanel-metrics" class="cms-panel space-y-4">
+        <p class="text-xs text-gray-400">Edit verified metrics below. Leave as <code class="text-gold-300">Growing every day</code> until audited numbers are confirmed.</p>
+        <div id="cmsMetricsInputs" class="grid sm:grid-cols-2 gap-4"></div>
+        <button onclick="saveCmsMetrics()" class="btn-gold px-6 py-2.5 rounded-xl text-xs font-bold">Save &amp; Publish Metrics</button>
+      </div>
+
+      <!-- Tab: Clients & Partners Manager -->
+      <div id="cmsPanel-clients" class="cms-panel hidden space-y-4">
+        <form onsubmit="addCmsClient(event)" class="grid sm:grid-cols-4 gap-3 bg-obsidian-950 p-4 rounded-2xl border border-gold-500/20">
+          <input type="text" id="cmsClientName" required placeholder="Verified Client / Partner Name" class="px-3 py-2 rounded-xl bg-obsidian-900 border border-gold-500/30 text-xs text-white" />
+          <input type="text" id="cmsClientIndustry" required placeholder="Industry / Sector" class="px-3 py-2 rounded-xl bg-obsidian-900 border border-gold-500/30 text-xs text-white" />
+          <select id="cmsClientType" class="px-3 py-2 rounded-xl bg-obsidian-900 border border-gold-500/30 text-xs text-white">
+            <option value="client">Selected Client</option>
+            <option value="partner">Strategic Partner</option>
+          </select>
+          <button type="submit" class="btn-gold px-4 py-2 rounded-xl text-xs font-bold">Add Verified Entry</button>
+        </form>
+        <div id="cmsClientsList" class="space-y-2 text-xs"></div>
+      </div>
+
+      <!-- Tab: Testimonial Approval Queue -->
+      <div id="cmsPanel-reviews" class="cms-panel hidden space-y-4">
+        <p class="text-xs text-gray-400">Approve verified client testimonials to display them publicly on the website.</p>
+        <div id="cmsReviewsQueue" class="space-y-3"></div>
+      </div>
+
+      <!-- Tab: Leads & Privacy-Conscious Analytics -->
+      <div id="cmsPanel-leads" class="cms-panel hidden space-y-5">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-4 rounded-2xl bg-obsidian-950 border border-gold-500/25">
+            <p class="text-[11px] text-gray-400">Session Page Views</p>
+            <p id="statViews" class="text-xl font-bold text-gold-300 mt-1">1</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-obsidian-950 border border-gold-500/25">
+            <p class="text-[11px] text-gray-400">AI Assistant Opens</p>
+            <p id="statAiOpens" class="text-xl font-bold text-gold-300 mt-1">0</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-obsidian-950 border border-gold-500/25">
+            <p class="text-[11px] text-gray-400">Consultation Briefs</p>
+            <p id="statLeads" class="text-xl font-bold text-gold-300 mt-1">0</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-obsidian-950 border border-gold-500/25">
+            <p class="text-[11px] text-gray-400">Newsletter Signups</p>
+            <p id="statSubs" class="text-xl font-bold text-gold-300 mt-1">0</p>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-gold-400 mb-2">Captured Consultation Leads</h4>
+          <div id="cmsLeadsTable" class="space-y-2 text-xs text-gray-300"></div>
+        </div>
+      </div>
+
+      <!-- Tab: Dynamic QR Destination -->
+      <div id="cmsPanel-qr" class="cms-panel hidden space-y-4">
+        <p class="text-xs text-gray-400">Update the official destination URL for the "Scan to Connect With AfriConsult" QR component.</p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input type="url" id="cmsQrUrlInput" value="https://wa.me/2348104030653" class="flex-1 px-4 py-2.5 rounded-xl bg-obsidian-950 border border-gold-500/30 text-xs text-white" />
+          <button onclick="updateQrDestination()" class="btn-gold px-5 py-2.5 rounded-xl text-xs font-bold">Update QR Link</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal (Privacy Policy & Terms) -->
+  <div id="legalModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-obsidian-900 border border-gold-500/50 rounded-3xl max-w-xl w-full p-7 relative shadow-2xl max-h-[85vh] overflow-y-auto">
+      <button onclick="closeModal('legalModal')" class="absolute top-5 right-5 p-2 rounded-xl bg-obsidian-800 text-gray-400 hover:text-white">✕</button>
+      <h3 id="legalModalTitle" class="font-display text-2xl font-bold text-white"></h3>
+      <div id="legalModalBody" class="mt-4 space-y-3 text-sm text-gray-300 leading-relaxed"></div>
+    </div>
+  </div>
+
+  <!-- Non-Intrusive Toast Notification Banner -->
+  <div id="toastBanner" class="hidden fixed top-24 right-5 z-50 max-w-sm px-5 py-3.5 rounded-2xl bg-obsidian-850 border border-gold-500 text-xs sm:text-sm text-white shadow-gold-strong"></div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT ARCHITECTURE: DATA, INTERACTIONS, CANVAS & AI ASSISTANT    -->
+  <!-- ===================================================================== -->
+  <script>
+    // =========================================================================
+    // 1. STATE & AUTHENTIC CMS DATA (NO FABRICATED METRICS/CLIENTS/REVIEWS)
+    // =========================================================================
+    const appState = {
+      analytics: {
+        views: 1,
+        aiOpens: 0,
+        leads: [],
+        subscribers: []
+      },
+      metrics: [
+        { id: 'm1', label: 'Businesses Supported', value: 'Growing every day' },
+        { id: 'm2', label: 'Projects Completed', value: 'Growing every day' },
+        { id: 'm3', label: 'Strategic Partnerships', value: 'Growing every day' },
+        { id: 'm4', label: 'Industries Served', value: '12 Core Sectors' },
+        { id: 'm5', label: 'Markets Reached', value: 'Nigeria & Expanding Africa' },
+        { id: 'm6', label: 'Client Satisfaction', value: 'Verified upon engagement' }
+      ],
+      clients: [], // Strictly empty until verified client entries are added via CMS
+      partners: [], // Strictly empty until verified partner entries are added via CMS
+      approvedTestimonials: [], // Strictly empty until verified client reviews are approved
+      pendingTestimonials: [],
+      activeTestimonialIdx: 0,
+      qrUrl: 'https://wa.me/2348104030653',
+      activeArticle: null
+    };
+
+    // 5-Step Approach Data
+    const approachSteps = [
+      {
+        step: '01',
+        name: 'Analyse',
+        title: 'Diagnostic Intelligence & Baseline Audit',
+        desc: 'We interrogate financial performance, operational workflows, customer economics, and market realities to uncover root bottlenecks and untapped profit pools.',
+        output: 'Diagnostic Intelligence Brief'
+      },
+      {
+        step: '02',
+        name: 'Strategise',
+        title: 'Commercial Architecture & Growth Roadmap',
+        desc: 'We formulate clear, prioritized strategic choices—defining target segments, value propositions, partnerships, and resource allocation.',
+        output: 'Actionable Strategic Blueprint'
+      },
+      {
+        step: '03',
+        name: 'Execute',
+        title: 'Hands-On Implementation & Deal Structuring',
+        desc: 'We work alongside your teams to deploy processes, negotiate commercial partnerships, structure procurement, and launch market initiatives.',
+        output: 'Operational Rollout & Execution'
+      },
+      {
+        step: '04',
+        name: 'Measure',
+        title: 'KPI Governance & Performance Analytics',
+        desc: 'We establish transparent executive scorecards and real-time analytics to track conversion, operational efficiency, and financial return.',
+        output: 'Executive KPI Dashboard'
+      },
+      {
+        step: '05',
+        name: 'Scale',
+        title: 'Systematisation & Multi-Market Expansion',
+        desc: 'Once unit economics and workflows are validated, we replicate winning systems across new territories, product lines, and enterprise accounts.',
+        output: 'Sustainable Scale Architecture'
+      }
+    ];
+
+    // 8 Services Data
+    const servicesData = [
+      {
+        id: 'biz-dev',
+        title: 'Business Development',
+        short: 'Business opportunity identification, market expansion, partnership development and growth strategy.',
+        ideal: 'Organisations seeking new B2B contracts, strategic alliances, or structured entry into Nigerian and regional markets.',
+        deliverables: [
+          'Commercial pipeline architecture & high-value opportunity mapping',
+          'Strategic partnership, joint-venture & distribution structuring',
+          'Enterprise pitch development & deal-closing advisory',
+          'Market entry & regional expansion execution plans'
+        ],
+        icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>'
+      },
+      {
+        id: 'biz-analytics',
+        title: 'Business Analytics',
+        short: 'Data-driven analysis, business intelligence, performance evaluation and decision support.',
+        ideal: 'Leadership teams needing clarity on margin drivers, customer retention, operational KPIs, and forecasting.',
+        deliverables: [
+          'Executive business intelligence (BI) & KPI performance frameworks',
+          'Revenue, cost-structure & profitability driver diagnostics',
+          'Financial & scenario modelling for capital allocation decisions',
+          'Operational bottleneck & productivity reporting'
+        ],
+        icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>'
+      },
+      {
+        id: 'strat-consulting',
+        title: 'Strategic Consulting',
+        short: 'Strategic planning, business transformation, operational improvement and growth planning.',
+        ideal: 'Boards, founders, and executives navigating restructuring, competitive shifts, or ambitious multi-year growth targets.',
+        deliverables: [
+          '3-to-5 year corporate strategy & competitive positioning',
+          'Business model innovation & turnaround transformation',
+          'Organisational alignment & governance design',
+          'Board-ready strategic execution roadmaps'
+        ],
+        icon: '<circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 3"/>'
+      },
+      {
+        id: 'biz-management',
+        title: 'Business Management',
+        short: 'Business process improvement, organisational support and performance management.',
+        ideal: 'Companies experiencing operational friction as headcount, project volume, or complexity increases.',
+        deliverables: [
+          'Standard Operating Procedures (SOPs) & workflow re-engineering',
+          'Departmental accountability & performance management systems',
+          'Executive project management office (PMO) oversight',
+          'Resource optimisation & operational cost discipline'
+        ],
+        icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>'
+      },
+      {
+        id: 'procurement',
+        title: 'Procurement & Sourcing',
+        short: 'Strategic sourcing, supplier identification, procurement support and commercial solutions.',
+        ideal: 'Enterprises and project operators requiring vetted suppliers, transparent tendering, and cost-effective sourcing.',
+        deliverables: [
+          'Verified local & international supplier identification and due diligence',
+          'Strategic sourcing, RFP/RFQ management & vendor negotiation',
+          'Supply-chain risk mitigation & commercial contract support',
+          'Procurement policy & cost-savings governance'
+        ],
+        icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>'
+      },
+      {
+        id: 'market-analysis',
+        title: 'Market & Opportunity Analysis',
+        short: 'Market research, competitor analysis, feasibility assessment and opportunity evaluation.',
+        ideal: 'Investors and businesses evaluating new product launches, capital projects, or sector diversification.',
+        deliverables: [
+          'Comprehensive feasibility studies & commercial viability reports',
+          'Competitor benchmarking & pricing intelligence',
+          'Customer demand validation & TAM/SAM/SOM sizing',
+          'Regulatory & macroeconomic risk assessments'
+        ],
+        icon: '<circle cx="11" cy="11" r="8"/><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35"/>'
+      },
+      {
+        id: 'digital-biz',
+        title: 'Digital Business Solutions',
+        short: 'Digital transformation, technology-enabled processes and business automation.',
+        ideal: 'Organisations ready to replace manual paperwork with automated workflows, CRM systems, and digital visibility.',
+        deliverables: [
+          'Digital workflow automation & CRM/ERP readiness advisory',
+          'AI-enabled customer engagement & lead capture architecture',
+          'Technology stack selection & vendor implementation oversight',
+          'Data capture & digital reporting modernisation'
+        ],
+        icon: '<rect x="2" y="3" width="20" height="14" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8M12 17v4"/>'
+      },
+      {
+        id: 'sme-scaling',
+        title: 'SME Growth & Scaling',
+        short: 'Helping small and medium-sized businesses establish systems, improve efficiency and prepare for sustainable growth.',
+        ideal: 'Founder-led SMEs transitioning from owner-dependent operations to structured, investor-ready enterprises.',
+        deliverables: [
+          'Founder-to-system operational transition frameworks',
+          'Sales engine design & customer acquisition playbooks',
+          'Financial hygiene, pricing strategy & cashflow discipline',
+          'Investor & institutional partnership readiness'
+        ],
+        icon: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18l-4 4m4-4l4 4M5 12h14"/>'
+      }
+    ];
+
+    // Signature Growth Framework (6 Circular Nodes)
+    const frameworkStages = [
+      {
+        num: '01',
+        name: 'Discover',
+        title: 'Opportunity & Context Discovery',
+        summary: 'We immerse ourselves in your commercial ecosystem—mapping internal capabilities, stakeholder dynamics, customer pain points, and emerging sector openings across Nigeria and Africa.',
+        activities: [
+          'Executive alignment interviews & commercial capability mapping',
+          'Market landscape scan & regulatory context review',
+          'Identification of immediate quick-win revenue & efficiency levers'
+        ],
+        outcome: 'Opportunity & Readiness Blueprint'
+      },
+      {
+        num: '02',
+        name: 'Analyse',
+        title: 'Evidence-Based Diagnostic Rigour',
+        summary: 'We replace assumptions with hard commercial data—evaluating unit economics, operational bottlenecks, competitor positioning, and supply chain vulnerabilities.',
+        activities: [
+          'Deep-dive financial, margin & operational workflow audit',
+          'Competitor & customer demand intelligence synthesis',
+          'Root-cause diagnosis of growth constraints'
+        ],
+        outcome: 'Diagnostic Intelligence Dossier'
+      },
+      {
+        num: '03',
+        name: 'Strategise',
+        title: 'Precision Growth & Execution Design',
+        summary: 'We architect a focused, realistic strategic plan with clear commercial priorities, resource budgets, partnership targets, and governance milestones.',
+        activities: [
+          'Go-to-market, pricing & business development strategy formulation',
+          'Procurement, operational & digital system architecture',
+          '90-day & 12-month milestone sequencing with clear ownership'
+        ],
+        outcome: 'Executive Strategic Execution Plan'
+      },
+      {
+        num: '04',
+        name: 'Execute',
+        title: 'Disciplined On-the-Ground Implementation',
+        summary: 'Unlike traditional advisors who stop at recommendations, AfriConsult actively supports execution—mobilising partnerships, systems, and commercial initiatives.',
+        activities: [
+          'Hands-on business development & partner engagement support',
+          'SOP deployment, team alignment & procurement execution',
+          'Weekly sprint governance to maintain execution momentum'
+        ],
+        outcome: 'Live Commercial & Operational Rollout'
+      },
+      {
+        num: '05',
+        name: 'Optimise',
+        title: 'Continuous Performance Calibration',
+        summary: 'Using live operational metrics and market feedback, we refine workflows, strengthen conversion rates, and eliminate inefficiencies.',
+        activities: [
+          'KPI scorecard tracking & variance analysis',
+          'Process bottleneck elimination & cost-to-serve improvement',
+          'Commercial messaging & sales funnel calibration'
+        ],
+        outcome: 'High-Efficiency Operating Engine'
+      },
+      {
+        num: '06',
+        name: 'Scale',
+        title: 'Repeatable Multi-Market Expansion',
+        summary: 'With proven systems and predictable unit economics in place, we guide structured expansion into new territories, enterprise accounts, and adjacent verticals.',
+        activities: [
+          'Playbook standardisation for regional replication',
+          'Strategic alliances & institutional capital readiness',
+          'Long-term governance for sustainable enterprise value'
+        ],
+        outcome: 'Sustainable Market Leadership'
+      }
+    ];
+    let currentFrameworkIdx = 0;
+
+    // 12 Industries Data
+    const industriesData = [
+      {
+        name: 'Energy & Oil and Gas',
+        overview: 'Supporting upstream, midstream, downstream, and clean-energy enterprises with commercial strategy, local content alignment, and technical partner sourcing.',
+        challenges: 'Complex regulatory compliance, tender qualification hurdles, capital intensity, and supply-chain lead times.',
+        solutions: 'Strategic bid advisory, OEM/vendor sourcing, commercial joint-venture structuring, and operational performance analytics.'
+      },
+      {
+        name: 'Marine & Offshore',
+        overview: 'Advising maritime logistics operators, vessel support providers, and offshore service firms on fleet utilisation, contract development, and procurement.',
+        challenges: 'High vessel operating costs, charter contract volatility, and stringent safety/compliance procurement demands.',
+        solutions: 'Commercial contract structuring, marine procurement sourcing, operational cost analytics, and client acquisition strategy.'
+      },
+      {
+        name: 'Technology',
+        overview: 'Helping B2B SaaS firms, fintechs, and enterprise IT integrators convert technical innovation into predictable enterprise revenue across Africa.',
+        challenges: 'Long enterprise sales cycles, pricing model calibration, and scaling customer success operations.',
+        solutions: 'Enterprise go-to-market execution, strategic channel partnerships, product-market feasibility, and sales process automation.'
+      },
+      {
+        name: 'Logistics & Transportation',
+        overview: 'Partnering with haulage, freight forwarding, warehousing, and last-mile operators to optimise route economics and B2B supply contracts.',
+        challenges: 'Fuel/maintenance cost inflation, asset underutilisation, and fragmented fleet tracking.',
+        solutions: 'Unit-economics analytics, corporate contract development, SOP standardisation, and digital dispatch workflow design.'
+      },
+      {
+        name: 'Agriculture & Agribusiness',
+        overview: 'Supporting commercial farms, agro-processors, and commodity aggregators in building resilient off-take agreements and efficient value chains.',
+        challenges: 'Post-harvest losses, input procurement volatility, and inconsistent commercial distribution channels.',
+        solutions: 'Off-taker partnership development, input sourcing optimisation, feasibility modelling, and supply chain structuring.'
+      },
+      {
+        name: 'Construction',
+        overview: 'Guiding civil engineering firms, EPC contractors, and building-material suppliers on tender strategy, project controls, and strategic sourcing.',
+        challenges: 'Material price fluctuations, subcontractor delays, and working-capital strain across project milestones.',
+        solutions: 'Bulk material procurement strategy, commercial bid positioning, project governance systems, and vendor due diligence.'
+      },
+      {
+        name: 'Professional Services',
+        overview: 'Helping legal, engineering, financial, and specialist advisory practices systematise client acquisition and scale beyond founder capacity.',
+        challenges: 'Feast-or-famine revenue cycles, partner bandwidth bottlenecks, and unstandardised delivery workflows.',
+        solutions: 'Structured B2B business development engines, service packaging, utilisation analytics, and operational governance.'
+      },
+      {
+        name: 'SMEs & Startups',
+        overview: 'Equipping high-potential Nigerian SMEs and growth-stage startups with institutional systems, commercial clarity, and execution discipline.',
+        challenges: 'Owner-centric operations, undocumented processes, cashflow leakage, and difficulty winning enterprise clients.',
+        solutions: 'End-to-end operational playbooks, sales pipeline architecture, financial analytics, and scale readiness.'
+      },
+      {
+        name: 'Real Estate',
+        overview: 'Advising property developers, facility managers, and commercial real-estate investors on feasibility, joint ventures, and asset positioning.',
+        challenges: 'Construction cost overruns, slow off-plan absorption, and fragmented facility management operations.',
+        solutions: 'Market feasibility studies, investor/JV structuring, commercial leasing strategy, and procurement cost control.'
+      },
+      {
+        name: 'Procurement & Supply Chain',
+        overview: 'Strengthening corporate procurement departments and distribution enterprises with vetted supplier networks and governance controls.',
+        challenges: 'Vendor opacity, single-source dependencies, and reactive purchasing that erodes margins.',
+        solutions: 'Strategic vendor sourcing, RFP management, inventory/demand analytics, and commercial negotiation frameworks.'
+      },
+      {
+        name: 'Financial Services',
+        overview: 'Supporting microfinance institutions, investment firms, and financial operators with market expansion, partnership structuring, and analytics.',
+        challenges: 'Customer acquisition costs, product differentiation, and operational risk management.',
+        solutions: 'Commercial partnership development, customer segment analytics, process optimisation, and growth strategy.'
+      },
+      {
+        name: 'Retail & Consumer Businesses',
+        overview: 'Helping FMCG distributors, retail chains, and consumer brands expand distribution footprints and improve inventory turnover.',
+        challenges: 'Thin retail margins, stockouts vs. dead inventory, and regional distributor management.',
+        solutions: 'Channel expansion strategy, SKU profitability analytics, supplier negotiation, and automated sales reporting.'
+      }
+    ];
+    let currentIndustryIdx = 0;
+
+    // Case Studies Architecture Templates (Clearly labelled as Structured Practice Frameworks)
+    const caseStudiesData = [
+      {
+        id: 'cs1',
+        badge: 'Structured Practice Mandate • Energy & Oil and Gas',
+        industry: 'Energy & Oil and Gas',
+        service: 'Procurement & Sourcing',
+        duration: '12 Weeks',
+        title: 'Commercial Vendor Qualification & Strategic Sourcing Architecture',
+        challenge: 'Mid-sized energy services contractor facing delayed project mobilisation due to fragmented international vendor sourcing and high procurement markups.',
+        strategy: 'Designed a direct-OEM supplier qualification matrix and standardised commercial RFP evaluation framework.',
+        execution: 'Vetted technical suppliers, negotiated multi-shipment commercial terms, and instituted transparent procurement governance.',
+        result: 'Structured procurement workflow reducing sourcing cycle friction and establishing auditable vendor compliance.'
+      },
+      {
+        id: 'cs2',
+        badge: 'Structured Practice Mandate • SMEs & Startups',
+        industry: 'SMEs & Startups',
+        service: 'SME Growth & Scaling',
+        duration: '16 Weeks',
+        title: 'Founder-to-System Operational & Commercial Transformation',
+        challenge: 'Fast-growing Lagos B2B enterprise experiencing delivery bottlenecks and inconsistent monthly revenue due to founder-dependent sales and ad-hoc workflows.',
+        strategy: 'Architected a repeatable B2B sales pipeline alongside documented departmental SOPs and weekly KPI governance.',
+        execution: 'Trained commercial leads, implemented CRM pipeline tracking, and instituted financial margin scorecards.',
+        result: 'Predictable commercial cadence, clear team accountability, and scalable operational readiness for enterprise contracts.'
+      },
+      {
+        id: 'cs3',
+        badge: 'Structured Practice Mandate • Logistics & Transportation',
+        industry: 'Logistics & Transportation',
+        service: 'Business Analytics',
+        duration: '10 Weeks',
+        title: 'Fleet Unit-Economics Diagnostic & Corporate Contract Expansion',
+        challenge: 'Regional haulage operator generating high top-line turnover but experiencing margin compression across multi-state corridors.',
+        strategy: 'Built route-level profitability models to isolate underperforming corridors and target high-margin B2B corporate retainers.',
+        execution: 'Re-priced corridor tariffs based on data diagnostics and executed targeted business development outreach to FMCG shippers.',
+        result: 'Data-backed pricing discipline and stronger recurring commercial contract mix.'
+      },
+      {
+        id: 'cs4',
+        badge: 'Structured Practice Mandate • Procurement & Supply Chain',
+        industry: 'Procurement & Supply Chain',
+        service: 'Business Development',
+        duration: '14 Weeks',
+        title: 'Market Entry & Strategic Distribution Partnership Structuring',
+        challenge: 'Commercial supplier seeking structured expansion into Lagos and South-South industrial buyers without bloated fixed overhead.',
+        strategy: 'Mapped high-volume industrial demand clusters and structured performance-aligned distribution partnerships.',
+        execution: 'Conducted feasibility validation, negotiated commercial partner agreements, and established quarterly volume reviews.',
+        result: 'Capital-efficient market penetration backed by enforceable commercial governance.'
+      }
+    ];
+
+    // Insights / Blog Articles Data
+    const insightCategories = [
+      'All',
+      'Business Strategy',
+      'Entrepreneurship',
+      'Business Analytics',
+      'African Markets',
+      'Procurement',
+      'Digital Transformation',
+      'SME Growth',
+      'Leadership',
+      'Industry Analysis'
+    ];
+    let selectedInsightCat = 'All';
+
+    const insightsData = [
+      {
+        id: 'art1',
+        category: 'Business Strategy',
+        title: 'Why Strategy Fails Without Execution Discipline in Nigerian Enterprises',
+        author: 'Edem O. Effiong',
+        role: 'Executive Director, AfriConsult Enterprise',
+        readTime: '5 min read',
+        excerpt: 'Many organisations invest heavily in annual retreats yet struggle to translate strategic goals into weekly operational outcomes. Here is how to close the execution gap.',
+        body: [
+          'Across Lagos and major African commercial hubs, ambitious organisations rarely suffer from a shortage of ideas. Instead, growth stalls in the space between strategic intent and daily operational execution.',
+          'At AfriConsult Enterprise, our diagnostic engagements consistently reveal three root causes: unquantified commercial priorities, unclear departmental ownership, and the absence of leading KPI indicators.',
+          'Closing this gap requires converting high-level ambitions into 90-day execution sprints, tying procurement and sales targets directly to unit economics, and reviewing variance every week with discipline.'
+        ]
+      },
+      {
+        id: 'art2',
+        category: 'Business Analytics',
+        title: 'From Gut Instinct to Decision Intelligence: Practical Analytics for Growing Firms',
+        author: 'Edem O. Effiong',
+        role: 'Business Analyst & Executive Director',
+        readTime: '6 min read',
+        excerpt: 'You do not need an expensive enterprise data warehouse to make data-driven decisions. Learn which five commercial metrics immediately sharpen margin clarity.',
+        body: [
+          'In volatile macroeconomic environments, relying solely on intuition for pricing, inventory, or customer acquisition exposes businesses to silent margin erosion.',
+          'Practical business analytics begins with clean visibility into customer acquisition cost, gross margin by product or corridor, receivables collection velocity, and operational fulfilment cycle time.',
+          'When leadership teams review these metrics consistently, capital allocation shifts away from vanity revenue toward resilient, cash-generating growth.'
+        ]
+      },
+      {
+        id: 'art3',
+        category: 'Procurement',
+        title: 'Strategic Sourcing as a Competitive Advantage in African Supply Chains',
+        author: 'AfriConsult Advisory Desk',
+        role: 'Procurement & Commercial Practice',
+        readTime: '4 min read',
+        excerpt: 'Treating procurement purely as an administrative function leaves significant value on the table. Strategic supplier partnerships protect margins and delivery timelines.',
+        body: [
+          'Supply chain disruptions and currency fluctuations have elevated procurement from a back-office necessity to a boardroom priority.',
+          'Organisations that implement structured vendor pre-qualification, dual-source resilience, and transparent RFP governance consistently outperform peers on project delivery and cost predictability.',
+          'AfriConsult works alongside commercial teams to vet reliable domestic and international suppliers while embedding enforceable service-level agreements.'
+        ]
+      },
+      {
+        id: 'art4',
+        category: 'SME Growth',
+        title: 'Transitioning from a Founder-Led Business to a Scalable Enterprise System',
+        author: 'Edem O. Effiong',
+        role: 'Executive Director, AfriConsult Enterprise',
+        readTime: '5 min read',
+        excerpt: 'When every commercial approval and client relationship depends on the founder, growth hits a natural ceiling. How to build repeatable systems that scale.',
+        body: [
+          'Founder grit builds early traction, but institutional systems build enduring enterprises. The inflection point arrives when operational complexity outpaces personal oversight.',
+          'Scaling sustainably requires documenting core Standard Operating Procedures, establishing a structured B2B business development pipeline, and empowering middle management with clear KPIs.',
+          'Through the AfriConsult Growth Framework, SMEs build the operational backbone required to win larger corporate contracts and attract strategic partners.'
+        ]
+      },
+      {
+        id: 'art5',
+        category: 'African Markets',
+        title: 'Structuring High-Trust Commercial Partnerships Across West African Markets',
+        author: 'AfriConsult Advisory Desk',
+        role: 'Business Development Practice',
+        readTime: '5 min read',
+        excerpt: 'Market expansion succeeds when local commercial realities are paired with international governance standards and aligned partner incentives.',
+        body: [
+          'Expanding across Nigeria and neighbouring West African markets rewards organisations that combine deep local market intelligence with disciplined partner due diligence.',
+          'Successful joint ventures and distribution alliances depend on transparent milestone commitments, clear commercial territory definitions, and regular performance reviews.',
+          'AfriConsult bridges the trust gap between local market operators and regional or international partners seeking reliable execution.'
+        ]
+      },
+      {
+        id: 'art6',
+        category: 'Digital Transformation',
+        title: 'Pragmatic Automation: Eliminating Operational Bottlenecks Without Over-Engineering',
+        author: 'AfriConsult Advisory Desk',
+        role: 'Digital Business Solutions',
+        readTime: '4 min read',
+        excerpt: 'Digital transformation should simplify workflows and accelerate customer response times—not burden teams with unused software.',
+        body: [
+          'The highest-ROI digital initiatives focus on eliminating repetitive manual handoffs in lead capture, customer support, invoicing, and executive reporting.',
+          'Integrating structured CRM pipelines with instant channels like WhatsApp Business allows consulting and B2B firms to respond to prospects in seconds while maintaining full audit trails.',
+          'Technology succeeds when mapped directly onto clean, well-defined business processes.'
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. INITIALISATION ON WINDOW LOAD
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      initHeroCanvas();
+      renderApproachSteps(0);
+      renderServices();
+      renderFramework(0);
+      renderIndustries(0);
+      renderMetrics();
+      renderClientsAndPartners();
+      renderCaseStudies();
+      renderTestimonials();
+      renderInsights();
+      initAIChat();
+      updateAdminAnalyticsUI();
+    });
+
+    // =========================================================================
+    // 3. HERO ANIMATED GLOBAL BUSINESS NETWORK CANVAS
+    // =========================================================================
+    function initHeroCanvas() {
+      const canvas = document.getElementById('heroNetworkCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let width = 0, height = 0;
+      let particles = [];
+      const mouse = { x: null, y: null, radius: 150 };
+
+      function resizeCanvas() {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        width = canvas.width = rect.width;
+        height = canvas.height = rect.height;
+        const count = Math.min(75, Math.max(30, Math.floor((width * height) / 18000)));
+        particles = [];
+        for (let i = 0; i < count; i++) {
+          particles.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.45,
+            vy: (Math.random() - 0.5) * 0.45,
+            r: Math.random() * 2 + 1.1,
+            gold: Math.random() > 0.3
+          });
+        }
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      window.addEventListener('mousemove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+      });
+
+      resizeCanvas();
+
+      function animate() {
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+
+          if (p.x < 0 || p.x > width) p.vx *= -1;
+          if (p.y < 0 || p.y > height) p.vy *= -1;
+
+          // Draw node
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = p.gold ? 'rgba(212, 175, 55, 0.8)' : 'rgba(243, 229, 171, 0.45)';
+          ctx.fill();
+
+          // Connect nearby nodes
+          for (let j = i + 1; j < particles.length; j++) {
+            const p2 = particles[j];
+            const dx = p.x - p2.x;
+            const dy = p.y - p2.y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < 145) {
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(p2.x, p2.y);
+              const alpha = (1 - dist / 145) * 0.26;
+              ctx.strokeStyle = `rgba(212, 175, 55, ${alpha})`;
+              ctx.lineWidth = 0.8;
+              ctx.stroke();
+            }
+          }
+
+          // Subtle cursor interaction
+          if (mouse.x !== null && mouse.y !== null) {
+            const mdx = p.x - mouse.x;
+            const mdy = p.y - mouse.y;
+            const mDist = Math.sqrt(mdx * mdx + mdy * mdy);
+            if (mDist < mouse.radius) {
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(mouse.x, mouse.y);
+              ctx.strokeStyle = `rgba(243, 229, 171, ${(1 - mDist / mouse.radius) * 0.35})`;
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+        requestAnimationFrame(animate);
+      }
+      animate();
+    }
+
+    // =========================================================================
+    // 4. MOBILE NAVIGATION & TOAST UTILITY
+    // =========================================================================
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const btn = document.getElementById('mobileMenuBtn');
+      const isHidden = menu.classList.contains('hidden');
+      menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+    }
+
+    function closeMobileMenu() {
+      document.getElementById('mobileMenu').classList.add('hidden');
+      document.getElementById('mobileMenuBtn').setAttribute('aria-expanded', 'false');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastBanner');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 4200);
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 5. ABOUT APPROACH 5-STEP INTERACTION
+    // =========================================================================
+    function renderApproachSteps(activeIdx) {
+      const container = document.getElementById('approachStepsGrid');
+      container.innerHTML = approachSteps.map((s, idx) => {
+        const active = idx === activeIdx;
+        return `
+          <button onclick="renderApproachSteps(${idx})" class="text-left p-5 rounded-2xl border transition-all ${
+            active
+              ? 'bg-gradient-to-br from-gold-500/20 to-obsidian-800 border-gold-400 shadow-gold-glow'
+              : 'bg-obsidian-850/80 border-gold-500/20 hover:border-gold-500/50'
+          }">
+            <div class="flex items-center justify-between mb-2">
+              <span class="font-display text-xs font-bold tracking-widest ${active ? 'text-gold-300' : 'text-gold-500/80'}">${s.step}</span>
+              ${idx < approachSteps.length - 1 ? '<span class="text-gold-500/50 text-xs">→</span>' : '<span class="text-gold-400 text-xs">★</span>'}
+            </div>
+            <h4 class="font-display text-lg font-bold ${active ? 'text-white' : 'text-gray-200'}">${s.name}</h4>
+            <p class="text-xs text-gray-400 mt-1 line-clamp-2">${s.title}</p>
+          </button>
+        `;
+      }).join('');
+
+      const current = approachSteps[activeIdx];
+      document.getElementById('approachStepBadge').textContent = `Step ${current.step} • ${current.name}`;
+      document.getElementById('approachStepTitle').textContent = current.title;
+      document.getElementById('approachStepDesc').textContent = current.desc;
+      document.getElementById('approachStepOutput').textContent = `Deliverable: ${current.output}`;
+    }
+
+    // =========================================================================
+    // 6. SERVICES CARDS & DETAIL MODAL
+    // =========================================================================
+    function renderServices() {
+      const grid = document.getElementById('servicesGrid');
+      grid.innerHTML = servicesData.map((srv) => `
+        <div class="exec-card rounded-2xl p-6 flex flex-col justify-between group">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-gold-500/10 border border-gold-500/35 flex items-center justify-center text-gold-400 group-hover:bg-gold-500 group-hover:text-obsidian-950 transition-all mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">${srv.icon}</svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white group-hover:text-gold-300 transition-colors">${srv.title}</h3>
+            <p class="text-xs sm:text-sm text-gray-400 mt-2.5 leading-relaxed">${srv.short}</p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-gold-500/15">
+            <button onclick="openServiceModal('${srv.id}')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gold-400 hover:text-gold-200 transition-colors">
+              <span>Learn More</span>
+              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openServiceModal(id) {
+      const srv = servicesData.find(s => s.id === id);
+      if (!srv) return;
+      document.getElementById('modalServiceTitle').textContent = srv.title;
+      document.getElementById('modalServiceDesc').textContent = srv.short;
+      document.getElementById('modalServiceIdeal').textContent = srv.ideal;
+      document.getElementById('modalServiceDeliverables').innerHTML = srv.deliverables.map(d => `
+        <li class="flex items-start gap-2.5">
+          <span class="text-gold-400 font-bold mt-0.5">◆</span>
+          <span>${d}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('modalServiceRequestBtn').onclick = () => {
+        closeModal('serviceModal');
+        const sel = document.getElementById('leadService');
+        if (sel) sel.value = srv.title;
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        showToast(`Pre-selected "${srv.title}" in Consultation Form`);
+      };
+
+      document.getElementById('serviceModal').classList.remove('hidden');
+    }
+
+    // =========================================================================
+    // 7. SIGNATURE SOLUTION: CIRCULAR AFRICONSULT GROWTH FRAMEWORK
+    // =========================================================================
+    function renderFramework(idx) {
+      currentFrameworkIdx = (idx + frameworkStages.length) % frameworkStages.length;
+      const nodesContainer = document.getElementById('frameworkOrbitNodes');
+      const pillsContainer = document.getElementById('frameworkPills');
+
+      // Position 6 circular nodes around a circle
+      nodesContainer.innerHTML = frameworkStages.map((stage, i) => {
+        const angleDeg = i * 60 - 90; // Start at 12 o'clock
+        const angleRad = (angleDeg * Math.PI) / 180;
+        const radiusPct = 41; // % from center
+        const leftPct = 50 + radiusPct * Math.cos(angleRad);
+        const topPct = 50 + radiusPct * Math.sin(angleRad);
+        const isActive = i === currentFrameworkIdx;
+
+        return `
+          <button
+            onclick="renderFramework(${i})"
+            style="left: ${leftPct}%; top: ${topPct}%; transform: translate(-50%, -50%);"
+            class="absolute z-20 w-20 h-20 sm:w-24 sm:h-24 rounded-full flex flex-col items-center justify-center text-center p-1.5 transition-all duration-300 border ${
+              isActive
+                ? 'bg-gradient-to-br from-gold-300 via-gold-500 to-gold-600 text-obsidian-950 border-white scale-110 shadow-gold-strong font-bold'
+                : 'bg-obsidian-900/95 text-gray-200 border-gold-500/45 hover:border-gold-300 hover:scale-105'
+            }">
+            <span class="text-[9px] sm:text-[10px] font-mono ${isActive ? 'text-obsidian-950/80' : 'text-gold-400'}">${stage.num}</span>
+            <span class="text-[11px] sm:text-xs font-bold leading-tight mt-0.5">${stage.name}</span>
+          </button>
+        `;
+      }).join('');
+
+      // Mobile / quick pills
+      pillsContainer.innerHTML = frameworkStages.map((stage, i) => `
+        <button onclick="renderFramework(${i})" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition-all ${
+          i === currentFrameworkIdx
+            ? 'bg-gold-500 text-obsidian-950 border-gold-400'
+            : 'bg-obsidian-850 text-gray-300 border-gold-500/25 hover:border-gold-400'
+        }">
+          ${stage.num}. ${stage.name}
+        </button>
+      `).join('');
+
+      // Update Briefing Panel
+      const activeStage = frameworkStages[currentFrameworkIdx];
+      document.getElementById('frameworkActiveCounter').textContent = `Stage ${activeStage.num} / 06`;
+      document.getElementById('fwStageTag').textContent = `Stage ${activeStage.num} • ${activeStage.name}`;
+      document.getElementById('fwStageTitle').textContent = activeStage.title;
+      document.getElementById('fwStageSummary').textContent = activeStage.summary;
+      document.getElementById('fwStageOutcome').textContent = activeStage.outcome;
+      document.getElementById('fwStageActivities').innerHTML = activeStage.activities.map(a => `
+        <li class="flex items-start gap-2.5">
+          <span class="text-gold-400 font-bold">✓</span>
+          <span>${a}</span>
+        </li>
+      `).join('');
+    }
+
+    function stepFramework(delta) {
+      renderFramework(currentFrameworkIdx + delta);
+    }
+
+    // =========================================================================
+    // 8. INDUSTRIES INTERACTIVE EXPLORER (12 SECTORS)
+    // =========================================================================
+    function renderIndustries(idx) {
+      currentIndustryIdx = idx;
+      const grid = document.getElementById('industriesGrid');
+      grid.innerHTML = industriesData.map((ind, i) => {
+        const active = i === idx;
+        return `
+          <button onclick="renderIndustries(${i})" class="text-left p-4 rounded-xl border transition-all flex items-center justify-between gap-2 ${
+            active
+              ? 'bg-gradient-to-r from-gold-500/20 to-obsidian-800 border-gold-400 text-white shadow-gold-glow'
+              : 'bg-obsidian-900 border-gold-500/20 text-gray-300 hover:border-gold-500/50 hover:text-white'
+          }">
+            <span class="text-xs sm:text-sm font-semibold leading-snug">${ind.name}</span>
+            <span class="text-xs ${active ? 'text-gold-300' : 'text-gold-500/50'}">→</span>
+          </button>
+        `;
+      }).join('');
+
+      const item = industriesData[idx];
+      document.getElementById('indIndexBadge').textContent = `${String(idx + 1).padStart(2, '0')} / 12`;
+      document.getElementById('indTitle').textContent = item.name;
+      document.getElementById('indOverview').textContent = item.overview;
+      document.getElementById('indChallenges').textContent = item.challenges;
+      document.getElementById('indSolutions').textContent = item.solutions;
+    }
+
+    function prefillConsultationFromIndustry() {
+      const sector = industriesData[currentIndustryIdx].name;
+      const sel = document.getElementById('leadIndustry');
+      if (sel) sel.value = sector;
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      showToast(`Selected "${sector}" in Consultation Form`);
+    }
+
+    // =========================================================================
+    // 9. AUTHENTIC METRICS, CLIENTS & CASE STUDIES
+    // =========================================================================
+    function renderMetrics() {
+      const grid = document.getElementById('metricsDisplayGrid');
+      grid.innerHTML = appState.metrics.map(m => `
+        <div class="p-5 rounded-2xl bg-obsidian-950/90 border border-gold-500/25 flex flex-col justify-between">
+          <span class="text-xs uppercase tracking-wider text-gray-400">${m.label}</span>
+          <div class="mt-3 flex items-center justify-between gap-2">
+            <span class="font-display text-lg sm:text-xl font-bold text-gold-300">${m.value}</span>
+            <span class="w-2 h-2 rounded-full bg-gold-500"></span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderClientsAndPartners() {
+      const clientGrid = document.getElementById('selectedClientsGrid');
+      const partnerGrid = document.getElementById('strategicPartnersGrid');
+
+      if (appState.clients.length === 0) {
+        clientGrid.innerHTML = [1, 2, 3, 4].map(() => `
+          <div class="h-28 rounded-2xl border border-dashed border-gold-500/30 bg-obsidian-900/60 flex flex-col items-center justify-center p-4 text-center">
+            <span class="text-xs font-semibold tracking-widest uppercase text-gray-400">Client Logo</span>
+            <span class="text-[10px] text-gray-500 mt-1">Verified Slot Available</span>
+          </div>
+        `).join('');
+      } else {
+        clientGrid.innerHTML = appState.clients.map(c => `
+          <div class="exec-card h-28 rounded-2xl p-4 flex flex-col items-center justify-center text-center">
+            <span class="font-display text-sm font-bold text-white">${c.name}</span>
+            <span class="text-[11px] text-gold-400 mt-1">${c.industry}</span>
+          </div>
+        `).join('');
+      }
+
+      if (appState.partners.length === 0) {
+        partnerGrid.innerHTML = [1, 2, 3, 4].map(() => `
+          <div class="h-28 rounded-2xl border border-dashed border-gold-500/30 bg-obsidian-900/60 flex flex-col items-center justify-center p-4 text-center">
+            <span class="text-xs font-semibold tracking-widest uppercase text-gray-400">Client Logo</span>
+            <span class="text-[10px] text-gray-500 mt-1">Strategic Partner Slot</span>
+          </div>
+        `).join('');
+      } else {
+        partnerGrid.innerHTML = appState.partners.map(p => `
+          <div class="exec-card h-28 rounded-2xl p-4 flex flex-col items-center justify-center text-center">
+            <span class="font-display text-sm font-bold text-white">${p.name}</span>
+            <span class="text-[11px] text-gold-400 mt-1">${p.industry}</span>
+          </div>
+        `).join('');
+      }
+    }
+
+    function renderCaseStudies() {
+      const indFilter = document.getElementById('caseIndustryFilter').value;
+      const srvFilter = document.getElementById('caseServiceFilter').value;
+      const filtered = caseStudiesData.filter(cs => {
+        const matchInd = indFilter === 'ALL' || cs.industry === indFilter;
+        const matchSrv = srvFilter === 'ALL' || cs.service === srvFilter;
+        return matchInd && matchSrv;
+      });
+
+      const grid = document.getElementById('caseStudiesGrid');
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full p-8 rounded-2xl border border-gold-500/25 bg-obsidian-900 text-center text-sm text-gray-400">No case studies match the selected filter combination. Reset filters to view all mandates.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(cs => `
+        <div class="exec-card rounded-2xl p-7 flex flex-col justify-between space-y-5">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full bg-gold-500/15 border border-gold-500/35 text-[11px] font-semibold text-gold-300">${cs.industry}</span>
+              <span class="text-xs text-gray-400">Duration: <strong class="text-gray-200">${cs.duration}</strong></span>
+            </div>
+            <h4 class="font-display text-xl font-bold text-white">${cs.title}</h4>
+            <p class="text-[11px] uppercase tracking-wider text-gold-400/90 mt-1">Service: ${cs.service}</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="p-3.5 rounded-xl bg-obsidian-950 border border-gold-500/15">
+              <span class="font-bold text-gold-400 uppercase block mb-1">1. Challenge</span>
+              <p class="text-gray-300 leading-relaxed">${cs.challenge}</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-obsidian-950 border border-gold-500/15">
+              <span class="font-bold text-gold-400 uppercase block mb-1">2. Strategy</span>
+              <p class="text-gray-300 leading-relaxed">${cs.strategy}</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-obsidian-950 border border-gold-500/15">
+              <span class="font-bold text-gold-400 uppercase block mb-1">3. Execution</span>
+              <p class="text-gray-300 leading-relaxed">${cs.execution}</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-obsidian-950 border border-gold-500/30">
+              <span class="font-bold text-gold-300 uppercase block mb-1">4. Result</span>
+              <p class="text-gray-200 leading-relaxed">${cs.result}</p>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // =========================================================================
+    // 10. TESTIMONIALS CAROUSEL & LEAVE A REVIEW WORKFLOW
+    // =========================================================================
+    function renderTestimonials() {
+      const box = document.getElementById('testimonialCarouselContent');
+      const controls = document.getElementById('testimonialControls');
+
+      if (appState.approvedTestimonials.length === 0) {
+        box.innerHTML = `
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-gold-500/35 bg-gold-500/10 text-xs font-semibold text-gold-300">
+            <span>✓ Verified Publication Policy</span>
+          </div>
+          <p class="font-display text-xl sm:text-2xl text-gray-200 italic">
+            "Verified client testimonial will appear here."
+          </p>
+          <p class="text-xs sm:text-sm text-gray-400 max-w-xl mx-auto">
+            AfriConsult Enterprise strictly publishes authentic client endorsements following documented engagement completion and client approval. Have you worked with our team? Click <strong class="text-gold-300">Leave a Review</strong> above.
+          </p>
+        `;
+        controls.innerHTML = '';
+        return;
+      }
+
+      const idx = appState.activeTestimonialIdx % appState.approvedTestimonials.length;
+      const rev = appState.approvedTestimonials[idx];
+      box.innerHTML = `
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-emerald-500/40 bg-emerald-500/10 text-xs font-semibold text-emerald-300">
+          <span>✓ Verified Client Endorsement</span>
+        </div>
+        <blockquote class="text-lg sm:text-xl text-white leading-relaxed font-light">
+          "${rev.text}"
+        </blockquote>
+        <div>
+          <p class="font-bold text-gold-300">${rev.name}</p>
+          <p class="text-xs text-gray-400">${rev.role} • ${rev.company} (${rev.location})</p>
+        </div>
+      `;
+
+      controls.innerHTML = appState.approvedTestimonials.map((_, i) => `
+        <button onclick="setTestimonialIdx(${i})" class="w-2.5 h-2.5 rounded-full transition-all ${i === idx ? 'bg-gold-400 w-6' : 'bg-gray-600'}"></button>
+      `).join('');
+    }
+
+    function setTestimonialIdx(i) {
+      appState.activeTestimonialIdx = i;
+      renderTestimonials();
+    }
+
+    function openReviewModal() {
+      document.getElementById('reviewModal').classList.remove('hidden');
+    }
+
+    function handleReviewSubmit(e) {
+      e.preventDefault();
+      const entry = {
+        id: 'rev-' + Date.now(),
+        name: document.getElementById('revName').value.trim(),
+        role: document.getElementById('revRole').value.trim(),
+        company: document.getElementById('revCompany').value.trim(),
+        location: document.getElementById('revLocation').value.trim(),
+        text: document.getElementById('revText').value.trim()
+      };
+      appState.pendingTestimonials.push(entry);
+      e.target.reset();
+      closeModal('reviewModal');
+      showToast('Thank you! Your review has been sent to the AfriConsult CMS approval queue.');
+    }
+
+    // =========================================================================
+    // 11. INSIGHTS / BLOG & NEWSLETTER
+    // =========================================================================
+    function renderInsights() {
+      const pills = document.getElementById('insightCategoryPills');
+      pills.innerHTML = insightCategories.map(cat => `
+        <button onclick="selectInsightCategory('${cat}')" class="px-3.5 py-2 rounded-xl text-xs font-semibold border transition-all ${
+          selectedInsightCat === cat
+            ? 'bg-gold-500 text-obsidian-950 border-gold-400'
+            : 'bg-obsidian-900 text-gray-300 border-gold-500/25 hover:border-gold-400'
+        }">
+          ${cat}
+        </button>
+      `).join('');
+
+      const query = (document.getElementById('insightSearchInput').value || '').toLowerCase();
+      const filtered = insightsData.filter(art => {
+        const matchCat = selectedInsightCat === 'All' || art.category === selectedInsightCat;
+        const matchQuery =
+          art.title.toLowerCase().includes(query) ||
+          art.excerpt.toLowerCase().includes(query) ||
+          art.category.toLowerCase().includes(query);
+        return matchCat && matchQuery;
+      });
+
+      const grid = document.getElementById('insightsGrid');
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full p-8 rounded-2xl border border-gold-500/25 bg-obsidian-900 text-center text-sm text-gray-400">No executive articles matched your filter.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(art => `
+        <article class="exec-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 text-xs mb-3">
+              <span class="text-gold-400 font-bold uppercase tracking-wider">${art.category}</span>
+              <span class="text-gray-500">${art.readTime}</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white leading-snug">${art.title}</h3>
+            <p class="text-xs sm:text-sm text-gray-400 mt-3 leading-relaxed">${art.excerpt}</p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-gold-500/15 flex items-center justify-between">
+            <span class="text-[11px] text-gray-400">${art.author}</span>
+            <button onclick="openArticleModal('${art.id}')" class="text-xs font-bold text-gold-400 hover:text-gold-200">
+              Read Briefing →
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function selectInsightCategory(cat) {
+      selectedInsightCat = cat;
+      renderInsights();
+    }
+
+    function openArticleModal(id) {
+      const art = insightsData.find(a => a.id === id);
+      if (!art) return;
+      appState.activeArticle = art;
+      document.getElementById('modalArticleCategory').textContent = art.category;
+      document.getElementById('modalArticleTitle').textContent = art.title;
+      document.getElementById('modalArticleMeta').textContent = `By ${art.author} (${art.role}) • ${art.readTime}`;
+      document.getElementById('modalArticleBody').innerHTML = art.body.map(p => `<p>${p}</p>`).join('');
+      document.getElementById('articleModal').classList.remove('hidden');
+    }
+
+    function shareCurrentArticle() {
+      const url = window.location.href.split('#')[0] + '#insights';
+      copyTextFallback(url);
+      showToast('Article link copied to clipboard.');
+    }
+
+    function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('nlName').value.trim();
+      const email = document.getElementById('nlEmail').value.trim();
+      appState.analytics.subscribers.push({ name, email, date: new Date().toLocaleDateString() });
+      updateAdminAnalyticsUI();
+      const fb = document.getElementById('newsletterFeedback');
+      fb.textContent = `Thank you, ${name}. You are subscribed to AfriConsult Business Intelligence (${email}).`;
+      fb.classList.remove('hidden');
+      e.target.reset();
+      showToast('Subscribed to AfriConsult Business Intelligence.');
+    }
+
+    // =========================================================================
+    // 12. CONSULTATION FORM, LEAD ROUTING & QR COPY
+    // =========================================================================
+    function handleConsultationSubmit(e) {
+      e.preventDefault();
+      const lead = {
+        id: 'LD-' + Math.floor(1000 + Math.random() * 9000),
+        name: document.getElementById('leadName').value.trim(),
+        company: document.getElementById('leadCompany').value.trim(),
+        email: document.getElementById('leadEmail').value.trim(),
+        phone: document.getElementById('leadPhone').value.trim(),
+        industry: document.getElementById('leadIndustry').value,
+        size: document.getElementById('leadSize').value,
+        service: document.getElementById('leadService').value,
+        scope: document.getElementById('leadScope').value,
+        method: document.getElementById('leadContactMethod').value,
+        time: document.getElementById('leadTime').value.trim() || 'Flexible Business Hours',
+        challenge: document.getElementById('leadChallenge').value.trim()
+      };
+
+      appState.analytics.leads.push(lead);
+      updateAdminAnalyticsUI();
+
+      // Build pre-populated WhatsApp follow-up link
+      const waText = encodeURIComponent(
+        `Hello AfriConsult Enterprise (Ref: ${lead.id}),\n` +
+        `Name: ${lead.name} (${lead.company})\n` +
+        `Service: ${lead.service} | Sector: ${lead.industry}\n` +
+        `Preferred Contact: ${lead.method}\n` +
+        `Brief: ${lead.challenge}`
+      );
+      document.getElementById('consultationWhatsAppLink').href = `https://wa.me/2348104030653?text=${waText}`;
+      document.getElementById('consultationRouteSummary').textContent =
+        `Reference ${lead.id} has been routed to our ${lead.service} practice desk (${lead.industry}). Confirmation logged for ${lead.email}.`;
+
+      document.getElementById('consultationForm').classList.add('hidden');
+      document.getElementById('consultationSuccessBox').classList.remove('hidden');
+      showToast(`Consultation Brief ${lead.id} submitted successfully.`);
+    }
+
+    function resetConsultationForm() {
+      document.getElementById('consultationForm').reset();
+      document.getElementById('consultationSuccessBox').classList.add('hidden');
+      document.getElementById('consultationForm').classList.remove('hidden');
+    }
+
+    function copyContactVCard() {
+      const card =
+        'AfriConsult ENTERPRISE — Strategic Business Scaling\n' +
+        'Edem O. Effiong (Executive Director)\n' +
+        'Phone/WhatsApp: +234 810 403 0653\n' +
+        'Email: africonenterprise@gmail.com\n' +
+        'Website: www.africon.ng\n' +
+        'Address: Balogun Estate Road, Balogun Town, Lekki, Lagos State, Nigeria';
+      copyTextFallback(card);
+      showToast('AfriConsult contact card copied to clipboard.');
+    }
+
+    function copyTextFallback(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    }
+
+    // =========================================================================
+    // 13. AI CUSTOMER SUPPORT & META WHATSAPP BUSINESS ASSISTANT
+    // =========================================================================
+    const whatsappMenuOptions = [
+      { num: '1', label: 'Our Services' },
+      { num: '2', label: 'Request Consultation' },
+      { num: '3', label: 'Business Growth Support' },
+      { num: '4', label: 'Procurement & Sourcing' },
+      { num: '5', label: 'Business Analytics' },
+      { num: '6', label: 'Talk to a Consultant' },
+      { num: '7', label: 'Our Clients & Projects' }
+    ];
+
+    function toggleAIChat(forceState) {
+      const win = document.getElementById('aiChatWindow');
+      const shouldOpen = typeof forceState === 'boolean' ? forceState : win.classList.contains('hidden');
+      if (shouldOpen) {
+        win.classList.remove('hidden');
+        appState.analytics.aiOpens++;
+        updateAdminAnalyticsUI();
+      } else {
+        win.classList.add('hidden');
+      }
+    }
+
+    function initAIChat() {
+      resetAIConversation();
+    }
+
+    function resetAIConversation() {
+      const feed = document.getElementById('aiMessagesFeed');
+      feed.innerHTML = '';
+      appendAIMessage(
+        'Welcome to AfriConsult Enterprise. How can we help your business today?',
+        true
+      );
+    }
+
+    function appendAIMessage(text, includeMenu = false) {
+      const feed = document.getElementById('aiMessagesFeed');
+      const wrap = document.createElement('div');
+      wrap.className = 'bg-obsidian-850 border border-gold-500/30 rounded-2xl rounded-tl-sm p-3.5 text-gray-200 space-y-2.5';
+      
+      const p = document.createElement('p');
+      p.className = 'leading-relaxed whitespace-pre-line';
+      p.textContent = text;
+      wrap.appendChild(p);
+
+      if (includeMenu) {
+        const menuDiv = document.createElement('div');
+        menuDiv.className = 'grid grid-cols-1 gap-1.5 pt-1';
+        whatsappMenuOptions.forEach(opt => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'text-left px-3 py-2 rounded-xl bg-obsidian-950 hover:bg-gold-500/15 border border-gold-500/25 hover:border-gold-400 text-xs text-gold-300 font-medium transition-all';
+          btn.textContent = `${opt.num}. ${opt.label}`;
+          btn.onclick = () => processAIQuery(`${opt.num}. ${opt.label}`);
+          menuDiv.appendChild(btn);
+        });
+        wrap.appendChild(menuDiv);
+      }
+
+      feed.appendChild(wrap);
+      feed.scrollTop = feed.scrollHeight;
+    }
+
+    function appendUserMessage(text) {
+      const feed = document.getElementById('aiMessagesFeed');
+      const wrap = document.createElement('div');
+      wrap.className = 'ml-auto max-w-[85%] bg-gold-500 text-obsidian-950 font-semibold rounded-2xl rounded-tr-sm px-3.5 py-2.5';
+      wrap.textContent = text;
+      feed.appendChild(wrap);
+      feed.scrollTop = feed.scrollHeight;
+    }
+
+    function handleAIChatInput(e) {
+      e.preventDefault();
+      const input = document.getElementById('aiUserInput');
+      const val = input.value.trim();
+      if (!val) return;
+      input.value = '';
+      processAIQuery(val);
+    }
+
+    function processAIQuery(raw) {
+      appendUserMessage(raw);
+      const q = raw.toLowerCase();
+      let reply = '';
+      let waContext = raw;
+
+      if (q.startsWith('1') || q.includes('service')) {
+        reply =
+          'AfriConsult Enterprise delivers 8 integrated practices:\n' +
+          '• Business Development\n• Business Analytics\n• Strategic Consulting\n• Business Management\n• Procurement & Sourcing\n• Market & Opportunity Analysis\n• Digital Business Solutions\n• SME Growth & Scaling\n\nWould you like to request a consultation or continue with a human consultant on WhatsApp?';
+      } else if (q.startsWith('2') || q.includes('consult') || q.includes('book') || q.includes('schedule')) {
+        reply =
+          'We would be pleased to schedule an executive consultation. You can complete our Consultation Brief directly on this page (#contact) or transfer immediately to our WhatsApp Business desk (+234 810 403 0653) with Edem O. Effiong’s advisory team.';
+      } else if (q.startsWith('3') || q.includes('growth') || q.includes('scale') || q.includes('sme')) {
+        reply =
+          'Through the AfriConsult Growth Framework (Discover → Analyse → Strategise → Execute → Optimise → Scale), we help businesses establish repeatable systems, unlock B2B opportunities, and scale sustainably.';
+      } else if (q.startsWith('4') || q.includes('procure') || q.includes('sourc')) {
+        reply =
+          'Our Procurement & Sourcing practice handles vetted local & international supplier identification, RFP/RFQ management, commercial negotiation, and supply-chain risk governance.';
+      } else if (q.startsWith('5') || q.includes('analytic') || q.includes('data')) {
+        reply =
+          'Our Business Analytics team builds executive KPI scorecards, margin & unit-economics diagnostics, feasibility studies, and commercial decision-support models.';
+      } else if (q.startsWith('6') || q.includes('human') || q.includes('talk') || q.includes('agent') || q.includes('contact')) {
+        reply =
+          'Direct Executive Contact:\n' +
+          '• Principal: Edem O. Effiong (Executive Director)\n' +
+          '• Phone / WhatsApp: +234 810 403 0653\n' +
+          '• Email: africonenterprise@gmail.com\n' +
+          '• Office: Balogun Estate Road, Balogun Town, Lekki, Lagos\n\nClick "Chat on WhatsApp ↗" below to continue seamlessly with a human consultant.';
+      } else if (q.startsWith('7') || q.includes('client') || q.includes('project')) {
+        reply =
+          'AfriConsult serves 12 core sectors including Energy & Oil and Gas, Marine & Offshore, Technology, Logistics, Construction, Procurement, and SMEs. View our structured Case Study mandates in the Clients section above.';
+      } else {
+        reply =
+          'Thank you for reaching out to AfriConsult Enterprise. Based on your enquiry, our advisory team can assist with tailored strategic, analytical, or procurement support. Select an option from the menu or click "Chat on WhatsApp ↗" below to speak directly with a consultant.';
+      }
+
+      // Update WhatsApp Handoff URL dynamically with conversation context
+      const waBtn = document.getElementById('aiWhatsAppHandoffBtn');
+      waBtn.href = `https://wa.me/2348104030653?text=${encodeURIComponent('AfriConsult Website AI Handoff: ' + waContext)}`;
+
+      setTimeout(() => {
+        appendAIMessage(reply, false);
+      }, 250);
+    }
+
+    // =========================================================================
+    // 14. ADMIN CMS & ANALYTICS MODAL LOGIC
+    // =========================================================================
+    function openAdminModal(initialTab = 'metrics') {
+      renderCmsMetricsEditor();
+      renderCmsClientsList();
+      renderCmsReviewsQueue();
+      updateAdminAnalyticsUI();
+      switchCmsTab(initialTab);
+      document.getElementById('adminModal').classList.remove('hidden');
+    }
+
+    function switchCmsTab(tab) {
+      document.querySelectorAll('.cms-panel').forEach(p => p.classList.add('hidden'));
+      document.querySelectorAll('.cms-tab-btn').forEach(b => {
+        b.classList.remove('bg-gold-500', 'text-obsidian-950');
+        b.classList.add('bg-obsidian-800', 'text-gray-300');
+      });
+      document.getElementById(`cmsPanel-${tab}`).classList.remove('hidden');
+      const activeBtn = document.getElementById(`cmsTabBtn-${tab}`);
+      activeBtn.classList.remove('bg-obsidian-800', 'text-gray-300');
+      activeBtn.classList.add('bg-gold-500', 'text-obsidian-950');
+    }
+
+    function renderCmsMetricsEditor() {
+      const container = document.getElementById('cmsMetricsInputs');
+      container.innerHTML = appState.metrics.map((m, i) => `
+        <div>
+          <label class="block text-[11px] uppercase tracking-wider text-gray-400 mb-1">${m.label}</label>
+          <input type="text" id="cmsMetricVal-${i}" value="${m.value}" class="w-full px-3.5 py-2 rounded-xl bg-obsidian-950 border border-gold-500/30 text-xs text-white" />
+        </div>
+      `).join('');
+    }
+
+    function saveCmsMetrics() {
+      appState.metrics.forEach((m, i) => {
+        const val = document.getElementById(`cmsMetricVal-${i}`).value.trim();
+        if (val) m.value = val;
+      });
+      renderMetrics();
+      showToast('Business Impact Metrics updated across the website.');
+    }
+
+    function addCmsClient(e) {
+      e.preventDefault();
+      const name = document.getElementById('cmsClientName').value.trim();
+      const industry = document.getElementById('cmsClientIndustry').value.trim();
+      const type = document.getElementById('cmsClientType').value;
+      if (type === 'client') {
+        appState.clients.push({ name, industry });
+      } else {
+        appState.partners.push({ name, industry });
+      }
+      e.target.reset();
+      renderClientsAndPartners();
+      renderCmsClientsList();
+      showToast(`Added verified ${type}: ${name}`);
+    }
+
+    function renderCmsClientsList() {
+      const list = document.getElementById('cmsClientsList');
+      const all = [
+        ...appState.clients.map((c, idx) => ({ ...c, type: 'Selected Client', idx, kind: 'client' })),
+        ...appState.partners.map((p, idx) => ({ ...p, type: 'Strategic Partner', idx, kind: 'partner' }))
+      ];
+      if (all.length === 0) {
+        list.innerHTML = `<p class="text-gray-500 italic">No verified client or partner logos added yet. Placeholder slots are currently active.</p>`;
+        return;
+      }
+      list.innerHTML = all.map(item => `
+        <div class="flex items-center justify-between p-3 rounded-xl bg-obsidian-950 border border-gold-500/20">
+          <div>
+            <strong class="text-white">${item.name}</strong> <span class="text-gold-400">(${item.type} • ${item.industry})</span>
+          </div>
+          <button onclick="removeCmsEntity('${item.kind}', ${item.idx})" class="text-red-400 hover:underline">Remove</button>
+        </div>
+      `).join('');
+    }
+
+    function removeCmsEntity(kind, idx) {
+      if (kind === 'client') appState.clients.splice(idx, 1);
+      else appState.partners.splice(idx, 1);
+      renderClientsAndPartners();
+      renderCmsClientsList();
+    }
+
+    function renderCmsReviewsQueue() {
+      const queue = document.getElementById('cmsReviewsQueue');
+      if (appState.pendingTestimonials.length === 0) {
+        queue.innerHTML = `<p class="text-xs text-gray-500 italic">No pending client reviews awaiting approval. Use "Leave a Review" on the page to test the approval workflow.</p>`;
+        return;
+      }
+      queue.innerHTML = appState.pendingTestimonials.map((r, i) => `
+        <div class="p-4 rounded-xl bg-obsidian-950 border border-gold-500/30 space-y-2">
+          <div class="flex items-center justify-between">
+            <strong class="text-sm text-white">${r.name} — ${r.role}, ${r.company}</strong>
+            <span class="text-xs text-gold-400">${r.location}</span>
+          </div>
+          <p class="text-xs text-gray-300">"${r.text}"</p>
+          <div class="flex gap-2 pt-1">
+            <button onclick="approveReview(${i})" class="btn-gold px-3 py-1.5 rounded-lg text-xs font-bold">Approve &amp; Publish</button>
+            <button onclick="rejectReview(${i})" class="px-3 py-1.5 rounded-lg border border-red-500/40 text-xs text-red-300">Decline</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function approveReview(idx) {
+      const [approved] = appState.pendingTestimonials.splice(idx, 1);
+      if (approved) {
+        appState.approvedTestimonials.push(approved);
+        renderTestimonials();
+        renderCmsReviewsQueue();
+        showToast(`Published verified review from ${approved.name}.`);
+      }
+    }
+
+    function rejectReview(idx) {
+      appState.pendingTestimonials.splice(idx, 1);
+      renderCmsReviewsQueue();
+      showToast('Review removed from queue.');
+    }
+
+    function updateAdminAnalyticsUI() {
+      document.getElementById('statViews').textContent = appState.analytics.views;
+      document.getElementById('statAiOpens').textContent = appState.analytics.aiOpens;
+      document.getElementById('statLeads').textContent = appState.analytics.leads.length;
+      document.getElementById('statSubs').textContent = appState.analytics.subscribers.length;
+
+      const table = document.getElementById('cmsLeadsTable');
+      if (appState.analytics.leads.length === 0) {
+        table.innerHTML = `<p class="text-gray-500 italic">No consultation briefs submitted in this session yet.</p>`;
+      } else {
+        table.innerHTML = appState.analytics.leads.map(l => `
+          <div class="p-3 rounded-xl bg-obsidian-950 border border-gold-500/20">
+            <div class="flex justify-between font-bold text-white">
+              <span>${l.id}: ${l.name} (${l.company})</span>
+              <span class="text-gold-400">${l.service}</span>
+            </div>
+            <p class="text-gray-400 mt-1">${l.email} • ${l.phone} • ${l.industry}</p>
+          </div>
+        `).join('');
+      }
+    }
+
+    function updateQrDestination() {
+      const url = document.getElementById('cmsQrUrlInput').value.trim();
+      if (!url) return;
+      appState.qrUrl = url;
+      document.getElementById('qrDirectHref').href = url;
+      document.getElementById('qrDestinationLabel').textContent = `Active QR Destination: ${url}`;
+      showToast('QR Code destination updated.');
+    }
+
+    function openLegalModal(type) {
+      const title = document.getElementById('legalModalTitle');
+      const body = document.getElementById('legalModalBody');
+      if (type === 'privacy') {
+        title.textContent = 'Privacy Policy — AfriConsult Enterprise';
+        body.innerHTML = `
+          <p>AfriConsult ENTERPRISE ("we", "our", "us") respects your corporate and personal privacy in accordance with the Nigeria Data Protection Act (NDPA) and international data governance standards.</p>
+          <p>Information submitted through our consultation forms, newsletter dispatch, or WhatsApp Business assistant is used strictly to respond to your advisory enquiries, deliver requested insights, and manage client engagements.</p>
+          <p>We never sell or rent client data to third parties. For data access or deletion requests, contact <strong>africonenterprise@gmail.com</strong>.</p>
+        `;
+      } else {
+        title.textContent = 'Terms of Engagement — AfriConsult Enterprise';
+        body.innerHTML = `
+          <p>All materials, methodologies (including The AfriConsult Growth Framework), and strategic insights published on <strong>www.africon.ng</strong> are the intellectual property of AfriConsult ENTERPRISE.</p>
+          <p>Formal consulting engagements are governed by mutually executed Statements of Work (SOW) and Non-Disclosure Agreements (NDA) issued by AfriConsult Enterprise, Lekki, Lagos State, Nigeria.</p>
+        `;
+      }
+      document.getElementById('legalModal').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
